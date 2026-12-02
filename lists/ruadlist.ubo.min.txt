@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Tue, 01 Dec 2026 10:43:25 +0000
-! Diff-Path: ../patches/2026.12.1.643.patch#ruadlist
+! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
+! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -16274,7 +16274,6 @@ pronovostroy.ru##.card-special-gallery--topic
 solidarnost.org##.card-yandex
 1tv.ru##.card.promo
 matematika-doma.org#?#.card:-abp-has(> .card-body > .custom > div[class^="custom"][class$="ad"])
-edimdoma.ru##.card_commercial
 marketsakhcom.ru#?#.cards__col:-abp-has(> .card_cb)
 kasparov.ru,ria-m.tv##.caroufredsel_wrapper
 programy.com.ua##.cars2
@@ -17403,6 +17402,7 @@ vg-news.ru##.main-small-right-block
 nv.ua##.main-wrapper .container > .row > a[target="_blank"] > picture
 autostat.ru##.mainBannerBlockCenter
 polosedan-club.com##.mainContent > #Notices
+edimdoma.ru##.mainGrid > nav.relative
 vuzopedia.ru##.mainReclame
 voennoedelo.com#?#.mainVideoWrapper:-abp-has(> script:last-child)
 au.ru##.main__appendix
@@ -18011,6 +18011,7 @@ allmoldova.com,gdeposylka.ru,infomir59.ru,pavlodar.news,pavon.kz,rentv-smolensk.
 roskomsvoboda.org##.promo-banner
 expertcen.ru##.promo-block
 habr.com##.promo-block_courses
+rusradio.ru##.promo-blocks
 regnum.ru##.promo-card-small
 app2top.ru##.promo-events-block
 vechirniy.kyiv.ua##.promo-inner > .container > a[href="https://vechirniy.kyiv.ua/reklama/"]
@@ -20717,6 +20718,9 @@ uznayvse.ru#?#article > .hidden:-abp-has(> [aria-label="Реклама"])
 zlatopil.com##article > a[target="_blank"][style="display: block; width: 100%;"]
 bankiros.ru#?#article > aside:-abp-has(> [data-offer])
 zmi.ck.ua##article > br + small
+edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
+edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
+edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
 riamo.ru,riamobalashiha.ru##article > div[class][style^="--"][style*="0px"]
 vladday.ru##article > div[style^="min-height:"]
 dtf.ru#?#article > figure:-abp-has(> .block-wrapper__content a[href]:-abp-contains(пополнить Steam))
