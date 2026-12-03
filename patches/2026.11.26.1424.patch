@@ -1,8 +1,8 @@
-diff name:ruadlist lines:113 checksum:f5462617c6
+diff name:ruadlist lines:141 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -29,6 +29,9 @@ a11410 1
 d12274 1
 a12274 1
 ||libertycity.*/img/bg-web-
+d13498 2
+a13499 1
+||tproger.ru/_tp/$xmlhttprequest
 a13651 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
 d14909 1
@@ -51,6 +54,14 @@ a17589 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18006 1
 rusradio.ru##.promo-blocks
+d18968 1
+a18968 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19517 1
+a19517 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 d19529 1
 d19531 1
 a19531 1
@@ -64,6 +75,8 @@ a20712 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20781 1
+tproger.ru##aside ~ div:empty
 d21115 1
 a21115 1
 knigavuhe.org,yummy-ani.me,yummyani.me##div[class*="adfinity_block"]
@@ -74,17 +87,30 @@ a21733 1
 yummy-ani.me,yummyani.me##div[id^="bayt-"]
 a22119 1
 igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
+d22721 1
+a22721 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22759 1
 a22759 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 a22848 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
 a23083 1
 www.avito.ru##div[class^="ads-_"]
 a23209 1
 ||liveball.*/vast$xmlhttprequest
+a23274 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 a23893 1
 ||embeds.rambler.ru/partners/credit-game/
+a23908 1
+||static.rambler.ru/browser/check-support.js
+d24343 1
+a24343 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24345 1
+a24345 1
+ya.ru##section[style*="sectilon-items-count:"]
 a25105 1
 ||digitalcaramel.com/caramel.sdk.js
 d27468 1
@@ -98,6 +124,8 @@ a27577 1
 baskino.film,dnepr.info,dugtor.ru,filmitorrent.net,filmitorrent.site,jetsetter.ua,kinoafisha.ua,kinobar.vip,kinoukr.com,konohatv.life,ladys.media,moskva.fm,newstudio.tv,nnm-club.me,nnmclub.ro,nnmclub.to,pay-day.ru,roem.ru,rusfootball.info,uakino-hd.com,uaserial.tv,utorr.cc,vc.ru,virusinfo.info,xxxadulttorrent.org,you-anime.ru,yummyanime.tv,zombie-film.live##body:not(#id):style(padding-top: 0 !important)
 a29521 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(abort-current-script, document.documentElement.innerHTML, пацаны)
+a29529 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 a29800 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(prevent-setTimeout, ['onerror'])
 d29832 1

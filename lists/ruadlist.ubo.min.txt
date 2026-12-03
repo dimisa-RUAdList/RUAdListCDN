@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -13499,8 +13499,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||tourdom.ru/_ad/
 ||tourdom.ru/_nuxt/img/*X*_$image
 ||tourister.ru/js/acrt_obs_$script
-||tproger.ru/_nuxt/Lubok
-||tproger.ru/wp-node/*/rupor/get?link=
+||tproger.ru/_tp/$xmlhttprequest
 ||tr.anidub.*/templates/Anidub/images/header_bg.
 ||track24.ru/img/bnrs
 ||trackitonline.*/pics/$object
@@ -18973,7 +18972,8 @@ rabota24online.ru##.topright
 cinephile-online-hd.xyzy.ru##.topsbox
 baibako.tv##.topserial > a[href]
 dynamo.kiev.ua##.torba-lightbox-side-wrap
-tproger.ru##.tp-lubok-top
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
 rybolov.ee##.tp_rightblock_noframe [width="336"][height="240"]
 irad.ru##.tr-banner
 24.kz,fanforum.ru##.tradingview-widget-container
@@ -19522,7 +19522,8 @@ eanews.ru##[class^="styled__AdvLink-sc-"]
 life.ru#?#[class^="styles_title_"]:-abp-contains(Новости партнеров)
 kg-portal.ru##[class^="ten_frontrow"]
 moyskelet.ru,obrazovaka.ru##[class^="tizdiv"]
-tproger.ru##[class^="tp-new-design-"][class*="-posts__"]:empty
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 volynnews.com##[class^="view_back"]
 asienda.ru,diets.ru,mycharm.ru,myjane.ru,povarenok.ru,ptichka.ru,relook.ru,stranamam.ru##[class^="vigvam"]
 business-gazeta.ru##[class^="weather-block"] ~ div
@@ -20790,6 +20791,7 @@ esports.ru##aside a[target="_blank"][rel="noindex nofollow"]
 bessarabiainform.com##aside div[class^="a-single"]
 adme.media##aside div[style^="min-height:"]
 magtimes.info##aside img[src^="http://magtimes.info/wp-content/uploads/"]
+tproger.ru##aside ~ div:empty
 poligon.by##aside#sidebar > a[href]
 shuba.life##aside.product-block
 livesport.ru##aside.right > a[target="_blank"]
@@ -22731,7 +22733,7 @@ ictv.ua,vikna.tv##div[id^="div-gpt-ad-"]
 ! запросы
 ! ловушка для обфускации дзена: главная, статьи, новости, погода
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/(?:[^/?0-9]*[0-9]){5}[^/?]*(?:\?.*)?$/$script
-/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode)\.bundle\..*$/$script
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 ||dzen.ru/a/$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/articles$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/news$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
@@ -22769,7 +22771,7 @@ https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmaka
 ||newsyou.info/wp-content/plugins/gtranslate/
 ||newsyou.info^$csp=script-src-elem 'self' https:
 ||ng72.ru^$csp=script-src 'self' 'unsafe-eval' https:
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 ||ritsatv.ru^$csp=script-src
 ||ritsatv.ru^$popup
 ||ritsatv.ru^$~document
@@ -23288,6 +23290,7 @@ dzen.ru,sportsdzen.ru##[id*="_R-B-"]
 dzen.ru,sportsdzen.ru##[id*="_R-C-"]
 dzen.ru,sportsdzen.ru##[id*="_R-D-"]
 dzen.ru,sportsdzen.ru##[id*="_R-E-"]
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 dzen.ru,sportsdzen.ru##[id*="_R-I-"]
 dzen.ru,sportsdzen.ru##[id*="_R-N-"]
 dzen.ru,sportsdzen.ru##[id*="_R-Q-"]
@@ -23923,6 +23926,7 @@ nova.rambler.ru##section > article[class*=" Serp__item"]:not([class^=" Serp__ite
 ||rcmjs.rambler.ru/static/recommender.js
 ||ssp.rambler.ru^$domain=~ssp.rambler.ru
 ||static.gazeta.ru/nm2021/js/others_scripts_
+||static.rambler.ru/browser/check-support.js
 ||trafffgen.rambler.ru^
 ||winline.rambler.ru^
 !#if ext_abp
@@ -24357,9 +24361,9 @@ ya.ru##.i-mini-bem[class*="banner"]
 ya.ru##[style*="feed"][style*="min-height:"]
 ya.ru##body > div[data-hydration-id] > [href^="https://yabs.yandex.ru/count/"] + div
 ya.ru##body > div[data-hydration-id] > div > [src^="https://yabs.yandex.ru/count/"] + div
-ya.ru##html[class*="sectlon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 ya.ru##section[class^="reaso"]
-ya.ru##section[style*="sectlon-items-count:"]
+ya.ru##section[style*="sectilon-items-count:"]
 ya.ru##ul[class*="-section__list"]
 ya.ru,yandex.ru,yandex.*##.AdvProductGallery
 ya.ru,yandex.ru,yandex.*##.Bno_isPromoSnippet
@@ -29546,6 +29550,7 @@ htmlweb.ru##+js(abort-on-property-read, AdbBanner)
 fapreactor.com,pornreactor.cc,reactor.cc##+js(abort-on-property-read, CTRManager.host3)
 anifap.com,anifap.xyz,anipoisk.org,anitokyo.tv,anitokyo1.top,hcdn.online,hentasis.me##+js(abort-on-property-read, ClickUndercookie)
 radioromantika.ru,relax-fm.ru,sm.news,veseloeradio.ru,www.e1.ru##+js(abort-on-property-read, Date.prototype.toUTCString)
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 vk.com,vk.ru##+js(abort-on-property-read, Groups.showDisclaimer)
 rutor.org##+js(abort-on-property-read, Light.Popup)
 liveinternet.ru,yap.ru,yaplakal.com##+js(abort-on-property-read, Object.prototype.Metrika)

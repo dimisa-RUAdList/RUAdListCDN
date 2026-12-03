@@ -1,8 +1,8 @@
-diff name:ruadlist lines:64 checksum:f5462617c6
+diff name:ruadlist lines:92 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -21,6 +21,9 @@ a11411 1
 d12275 1
 a12275 1
 ||libertycity.*/img/bg-web-
+d13499 2
+a13500 1
+||tproger.ru/_tp/$xmlhttprequest
 a13652 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
 d14910 1
@@ -38,10 +41,20 @@ a17593 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18010 1
 rusradio.ru##.promo-blocks
+d18972 1
+a18972 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19521 1
+a19521 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 a20716 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20785 1
+tproger.ru##aside ~ div:empty
 d21119 1
 a21119 1
 knigavuhe.org,yummy-ani.me,yummyani.me##div[class*="adfinity_block"]
@@ -50,16 +63,31 @@ meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-
 d21737 1
 a21737 1
 yummy-ani.me,yummyani.me##div[id^="bayt-"]
+d22726 1
+a22726 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22764 1
 a22764 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 a22853 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
 a23215 1
 ||liveball.*/vast$xmlhttprequest
+a23280 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
+a23915 1
+||static.rambler.ru/browser/check-support.js
+d24350 1
+a24350 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24352 1
+a24352 1
+ya.ru##section[style*="sectilon-items-count:"]
 d27476 1
 d27527 1
 a27528 1
 yummyani.me##img[src^="/assets/AdBlock"]
 a27559 1
 ||yummyani.me/assets/AdBlock
+a29538 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)

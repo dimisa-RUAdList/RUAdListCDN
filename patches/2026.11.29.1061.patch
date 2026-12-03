@@ -1,8 +1,8 @@
-diff name:ruadlist lines:38 checksum:f5462617c6
+diff name:ruadlist lines:66 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -14,6 +14,9 @@ a6888 1
 d12274 1
 a12274 1
 ||libertycity.*/img/bg-web-
+d13498 2
+a13499 1
+||tproger.ru/_tp/$xmlhttprequest
 a13651 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
 d14909 1
@@ -24,16 +27,41 @@ a17591 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18008 1
 rusradio.ru##.promo-blocks
+d18970 1
+a18970 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19519 1
+a19519 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 a20714 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20783 1
+tproger.ru##aside ~ div:empty
 a21221 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
+d22724 1
+a22724 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22762 1
 a22762 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 a22851 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
 a23213 1
 ||liveball.*/vast$xmlhttprequest
+a23278 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
+a23913 1
+||static.rambler.ru/browser/check-support.js
+d24348 1
+a24348 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24350 1
+a24350 1
+ya.ru##section[style*="sectilon-items-count:"]
+a29536 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)

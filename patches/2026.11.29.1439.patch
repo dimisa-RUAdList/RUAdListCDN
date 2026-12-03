@@ -1,8 +1,8 @@
-diff name:ruadlist lines:34 checksum:f5462617c6
+diff name:ruadlist lines:62 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -14,6 +14,9 @@ a6888 1
 d12274 1
 a12274 1
 ||libertycity.*/img/bg-web-
+d13498 2
+a13499 1
+||tproger.ru/_tp/$xmlhttprequest
 d14910 1
 d16274 1
 a17402 1
@@ -22,14 +25,39 @@ a17592 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18009 1
 rusradio.ru##.promo-blocks
+d18971 1
+a18971 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19520 1
+a19520 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 a20715 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20784 1
+tproger.ru##aside ~ div:empty
 a21222 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
+d22725 1
+a22725 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22763 1
 a22763 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 a22852 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
+a23280 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
+a23915 1
+||static.rambler.ru/browser/check-support.js
+d24350 1
+a24350 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24352 1
+a24352 1
+ya.ru##section[style*="sectilon-items-count:"]
+a29538 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)

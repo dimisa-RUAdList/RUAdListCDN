@@ -1,8 +1,8 @@
-diff name:ruadlist lines:147 checksum:f5462617c6
+diff name:ruadlist lines:175 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -38,6 +38,9 @@ d12908 1
 a12908 1
 ||profinance.ru/js/pf_hb.js
 d13049 3
+d13500 2
+a13501 1
+||tproger.ru/_tp/$xmlhttprequest
 a13653 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
 d14911 1
@@ -62,6 +65,14 @@ a17590 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18007 1
 rusradio.ru##.promo-blocks
+d18969 1
+a18969 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19518 1
+a19518 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 d19530 1
 d19532 1
 a19532 1
@@ -75,6 +86,8 @@ a20713 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20782 1
+tproger.ru##aside ~ div:empty
 a20790 1
 profinance.ru##aside[aria-label="Реклама"]
 d21115 1
@@ -94,17 +107,30 @@ d22291 1
 d22329 1
 a22341 1
 profinance.ru##main.markets-layout > .content-grid > aside
+d22722 1
+a22722 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22760 1
 a22760 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 a22849 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
 a23084 1
 www.avito.ru##div[class^="ads-_"]
 a23210 1
 ||liveball.*/vast$xmlhttprequest
+a23275 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 a23894 1
 ||embeds.rambler.ru/partners/credit-game/
+a23909 1
+||static.rambler.ru/browser/check-support.js
+d24344 1
+a24344 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24346 1
+a24346 1
+ya.ru##section[style*="sectilon-items-count:"]
 a25106 1
 ||digitalcaramel.com/caramel.sdk.js
 d27469 1
@@ -132,6 +158,8 @@ gamegpu.com,overclockers.ua##a[href*="foxtrot.com.ua/"]:style(pointer-events: no
 d28705 2
 a29515 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(abort-current-script, document.documentElement.innerHTML, пацаны)
+a29523 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 a29794 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(prevent-setTimeout, ['onerror'])
 d29826 1

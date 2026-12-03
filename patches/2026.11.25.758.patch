@@ -1,8 +1,8 @@
-diff name:ruadlist lines:187 checksum:f5462617c6
+diff name:ruadlist lines:215 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -40,6 +40,9 @@ a12905 4
 ||profinance.ru/js/pf_hb.js
 ||profinance.ru/js/tgbnr.js
 d13045 3
+d13496 2
+a13497 1
+||tproger.ru/_tp/$xmlhttprequest
 a13649 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
 d14907 1
@@ -71,6 +74,14 @@ a18076 1
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##.rb_new
 a18737 1
 7kanal.co.il##.taboola
+d18963 1
+a18963 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19512 1
+a19512 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 d19524 1
 d19526 1
 a19526 1
@@ -87,6 +98,8 @@ a20707 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20776 1
+tproger.ru##aside ~ div:empty
 a20784 1
 profinance.ru##aside[aria-label="Реклама"]
 d21109 1
@@ -114,9 +127,12 @@ d22284 1
 d22322 1
 a22334 1
 profinance.ru##main.markets-layout > .content-grid > aside
+d22715 1
+a22715 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22753 1
 a22753 1
-||pikabu.ru/ajax/*?vjH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
 d22783 1
 d22844 1
 a22844 1
@@ -138,8 +154,18 @@ liveball.sx,liveball.*#?#.sm-card:-abp-has(> a[target="_blank"])
 d23200 1
 a23201 1
 ||liveball.*/vast$xmlhttprequest
+a23266 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 a23885 1
 ||embeds.rambler.ru/partners/credit-game/
+a23900 1
+||static.rambler.ru/browser/check-support.js
+d24335 1
+a24335 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24337 1
+a24337 1
+ya.ru##section[style*="sectilon-items-count:"]
 a24429 1
 radio.yandex.ru##div[class^="DefaultLayout-module-scss-module_"][class$="_bottomBar"] > aside
 a25096 1
@@ -170,6 +196,8 @@ d28445 1
 d28696 2
 a29506 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(abort-current-script, document.documentElement.innerHTML, пацаны)
+a29514 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 a29785 1
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(prevent-setTimeout, ['onerror'])
 d29817 1

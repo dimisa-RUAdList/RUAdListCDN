@@ -1,14 +1,45 @@
-diff name:ruadlist lines:13 checksum:f5462617c6
+diff name:ruadlist lines:44 checksum:14da9696d4
 d4 2
 a5 2
-! Last modified: Wed, 02 Dec 2026 08:49:38 +0000
-! Diff-Path: ../patches/2026.12.2.529.patch#ruadlist
+! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
+! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
+d13502 2
+a13503 1
+||tproger.ru/_tp/$xmlhttprequest
 d16277 1
 a17405 1
 edimdoma.ru##.mainGrid > nav.relative
 a18013 1
 rusradio.ru##.promo-blocks
+d18975 1
+a18975 2
+tproger.ru##.tp-layout-new > div:empty
+tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19524 1
+a19524 2
+tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
+tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
 a20719 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
+a20788 1
+tproger.ru##aside ~ div:empty
+d22730 1
+a22730 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
+d22768 1
+a22768 1
+||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
+a23286 1
+dzen.ru,sportsdzen.ru##[id*="_R-F-"]
+a23921 1
+||static.rambler.ru/browser/check-support.js
+d24356 1
+a24356 1
+ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24358 1
+a24358 1
+ya.ru##section[style*="sectilon-items-count:"]
+a29544 1
+tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
