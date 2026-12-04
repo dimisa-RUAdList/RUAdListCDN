@@ -1,8 +1,8 @@
-diff name:ruadlist lines:66 checksum:14da9696d4
+diff name:ruadlist lines:95 checksum:0959bc9acc
 d4 2
 a5 2
-! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
-! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
+! Last modified: Fri, 04 Dec 2026 07:48:11 +0000
+! Diff-Path: ../patches/2026.12.4.468.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -11,6 +11,12 @@ a6529 1
 ||ussp.io^$third-party
 a6888 1
 ||webmedxml.com^$third-party
+a8060 1
+/endpoints/materials/otvetai*.$~third-party,xmlhttprequest
+a8169 1
+/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
+d10757 1
+d10897 1
 d12274 1
 a12274 1
 ||libertycity.*/img/bg-web-
@@ -19,14 +25,26 @@ a13499 1
 ||tproger.ru/_tp/$xmlhttprequest
 a13651 1
 ||vgtimes.ru/*?zones=$xmlhttprequest
+a14532 2
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > a[href^="/oxita/"]
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > div > a[href^="/oxita/"]
 d14909 1
+d15089 1
+d15277 1
+d16248 1
 d16273 1
 a17401 1
 edimdoma.ru##.mainGrid > nav.relative
+d17434 1
+a17434 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.mains > div > a[href^="/oxita/"]
 a17591 1
 nim.ru##.nav > li > a[title="Игры от наших"]
 a18008 1
 rusradio.ru##.promo-blocks
+d18941 3
+a18943 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.top_menu:last-child > .menu__drop > li > a[href^="/oxita/"]
 d18970 1
 a18970 2
 tproger.ru##.tp-layout-new > div:empty
@@ -35,6 +53,8 @@ d19519 1
 a19519 2
 tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
 tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
+d20587 1
+d20589 1
 a20714 3
 edimdoma.ru#?#article > div:-abp-has(> [style^="min-height:"] [id^="adfox_"])
 edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
@@ -43,14 +63,16 @@ a20783 1
 tproger.ru##aside ~ div:empty
 a21221 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
+d21478 4
 d22724 1
 a22724 1
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22762 1
 a22762 1
 ||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
-a22851 1
+a22851 2
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
+pikabu.ru#?#article:-abp-has(> .story__main > div[class] > div:empty)
 a23213 1
 ||liveball.*/vast$xmlhttprequest
 a23278 1
@@ -63,5 +85,12 @@ ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~
 d24350 1
 a24350 1
 ya.ru##section[style*="sectilon-items-count:"]
+a28086 1
+gamegpu.com,overclockers.ua##a[href*="://msi.gm/"]:style(pointer-events: none !important; color: inherit !important)
+d28653 2
 a29536 1
 tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
+d29913 1
+d30058 1
+a30058 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[value="Скачать"]:remove-attr(disabled)

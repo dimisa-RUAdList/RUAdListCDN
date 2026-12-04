@@ -1,11 +1,29 @@
-diff name:ruadlist lines:35 checksum:14da9696d4
+diff name:ruadlist lines:65 checksum:0959bc9acc
 d4 2
 a5 2
-! Last modified: Thu, 03 Dec 2026 11:20:24 +0000
-! Diff-Path: ../patches/2026.12.3.680.patch#ruadlist
+! Last modified: Fri, 04 Dec 2026 07:48:11 +0000
+! Diff-Path: ../patches/2026.12.4.468.patch#ruadlist
+a8064 1
+/endpoints/materials/otvetai*.$~third-party,xmlhttprequest
+a8173 1
+/plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
+d10761 1
+d10901 1
 d13502 2
 a13503 1
 ||tproger.ru/_tp/$xmlhttprequest
+a14537 2
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > a[href^="/oxita/"]
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > div > a[href^="/oxita/"]
+d15093 1
+d15281 1
+d16252 1
+d17438 1
+a17438 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.mains > div > a[href^="/oxita/"]
+d18947 3
+a18949 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.top_menu:last-child > .menu__drop > li > a[href^="/oxita/"]
 d18976 1
 a18976 2
 tproger.ru##.tp-layout-new > div:empty
@@ -14,14 +32,19 @@ d19525 1
 a19525 2
 tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
 tproger.ru#?#[class^="tp-new-design-"][class*="-posts__"]:-abp-has(> div:empty)
+d20593 1
+d20595 1
 a20792 1
 tproger.ru##aside ~ div:empty
+d21488 4
 d22734 1
 a22734 1
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
 d22772 1
 a22772 1
 ||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
+a22862 1
+pikabu.ru#?#article:-abp-has(> .story__main > div[class] > div:empty)
 a23290 1
 dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 a23925 1
@@ -32,5 +55,12 @@ ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~
 d24362 1
 a24362 1
 ya.ru##section[style*="sectilon-items-count:"]
+a28098 1
+gamegpu.com,overclockers.ua##a[href*="://msi.gm/"]:style(pointer-events: none !important; color: inherit !important)
+d28665 2
 a29548 1
 tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
+d29925 1
+d30070 1
+a30070 1
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[value="Скачать"]:remove-attr(disabled)
