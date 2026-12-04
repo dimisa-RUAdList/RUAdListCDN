@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Fri, 04 Dec 2026 16:53:45 +0000
-! Diff-Path: ../patches/2026.12.4.1013.patch#ruadlist
+! Last modified: Fri, 04 Dec 2026 23:49:36 +0000
+! Diff-Path: ../patches/2026.12.4.1429.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -8143,7 +8143,7 @@ _verified.php?code=*&server=runetki.com
 /load-xml/?id=*&roll=$third-party,xmlhttprequest
 /marketgid_$domain=~marketgid.com
 /marketplace.asp?
-/media/banners/*$domain=~altex.ro|~furaffinity.net|~trolle.media
+/media/banners/*$domain=~altex.ro|~altstream.online|~furaffinity.net|~trolle.media
 /mediaget-$domain=~mediaget-download.ru
 /mgid_automatically_creating_
 /mirmaek/*$image
@@ -13094,6 +13094,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||ruspicbox.ru^*/clicunder.js
 ||rusport.live/wp-content/uploads/*/branding_
 ||rusport.live/wp-content/uploads/wpadcenter_uploads/
+||rusradio.ru/static/a7-widget.js
 ||rusradio.ru/static/heart-widget.js
 ||russian.fi/include/banners.php
 ||russiandc.com/ebs_show.php?
