@@ -1,8 +1,8 @@
-diff name:ruadlist lines:213 checksum:43ef23f41d
+diff name:ruadlist lines:221 checksum:05860cbbc6
 d4 2
 a5 2
-! Last modified: Sat, 05 Dec 2026 07:29:42 +0000
-! Diff-Path: ../patches/2026.12.5.449.patch#ruadlist
+! Last modified: Sat, 05 Dec 2026 17:04:45 +0000
+! Diff-Path: ../patches/2026.12.5.1024.patch#ruadlist
 a309 1
 ||adsveliodev.net^$third-party
 a6439 1
@@ -74,6 +74,8 @@ d16275 1
 a16676 2
 oil-club.ru##.extendedAd
 oil-club.ru##.extendedAdRow
+a16864 1
+byxatab.org##.ggkod-side-topup
 a17401 1
 edimdoma.ru##.mainGrid > nav.relative
 d17434 1
@@ -92,6 +94,7 @@ d18969 1
 a18969 2
 tproger.ru##.tp-layout-new > div:empty
 tproger.ru#?#.tp-new-design-feed-posts__list-item:-abp-has(> div:empty)
+d19099 2
 d19518 1
 a19518 2
 tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
@@ -120,6 +123,9 @@ a21115 1
 knigavuhe.org,yummy-ani.me,yummyani.me##div[class*="adfinity_block"]
 a21219 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
+a21246 2
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 d21476 4
 d21733 1
 a21733 1
@@ -133,6 +139,8 @@ d22291 1
 d22329 1
 a22341 1
 profinance.ru##main.markets-layout > .content-grid > aside
+a22483 1
+sosalkino.guru,sosalkino.*##.jvpn-banner
 d22722 1
 a22722 1
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
