@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Sat, 05 Dec 2026 17:04:45 +0000
-! Diff-Path: ../patches/2026.12.5.1024.patch#ruadlist
+! Last modified: Sat, 05 Dec 2026 23:06:43 +0000
+! Diff-Path: ../patches/2026.12.5.1386.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -17986,6 +17986,7 @@ isport.ua##.premium-desk
 wowhead.com##.premium-promo-row
 animebuff.ru##.premium-wrapper
 bigmir.net##.premium_banner
+profinance.ru##.press-inline-ad
 ostro.org##.press-reliz
 vidoza.net##.prevent-first-click
 study.ru#?#.preview-item:-abp-has(> [id^="yandex_rtb"])
@@ -19250,7 +19251,7 @@ sport.ua##.wrap > div[style^="height"]
 avtosreda.ru##.wrap > noindex
 vse42.ru##.wrap-adplace-frame
 kurer-sreda.ru##.wrap-inf4x4
-kingp2p.top,livep2p.top,p2plive7.top##.wrap-overlay
+kingp2p.top,livep2p.top,p2plive7.top,sixsevens.live##.wrap-overlay
 osvita.ua##.wrapbanner
 novy.tv##.wrapper > #header > a[href][target="_blank"] > img
 grinkod.spb.ru##.wrapper > aside
@@ -22765,7 +22766,7 @@ https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmaka
 ||newsyou.info/wp-content/plugins/gtranslate/
 ||newsyou.info^$csp=script-src-elem 'self' https:
 ||ng72.ru^$csp=script-src 'self' 'unsafe-eval' https:
-||pikabu.ru/ajax/*?vkH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vlH9h=$xmlhttprequest
 ||ritsatv.ru^$csp=script-src
 ||ritsatv.ru^$popup
 ||ritsatv.ru^$~document
