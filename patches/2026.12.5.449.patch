@@ -1,8 +1,18 @@
-diff name:ruadlist lines:20 checksum:c1c5e56eb9
+diff name:ruadlist lines:41 checksum:52aaf412bd
 d4 2
 a5 2
-! Last modified: Sun, 06 Dec 2026 03:52:16 +0000
-! Diff-Path: ../patches/2026.12.6.232.patch#ruadlist
+! Last modified: Sun, 06 Dec 2026 13:16:09 +0000
+! Diff-Path: ../patches/2026.12.6.796.patch#ruadlist
+d282 1
+a1608 1
+||digitalcaramel.com^$third-party
+a12912 2
+||profinance.ru/aspnet/ads/
+||profinance.ru/aspnet/assets/andromeda/
+a15501 1
+profinance.ru##.andromeda-crown
+a16233 1
+rknweb.ru##.btn-help
 a16866 1
 byxatab.org##.ggkod-side-topup
 a17987 1
@@ -11,11 +21,22 @@ d19104 2
 d19254 1
 a19254 1
 kingp2p.top,livep2p.top,p2plive7.top,sixsevens.live##.wrap-overlay
+a19380 1
+profinance.ru##[aria-label^="Реклама"]
+a21188 1
+mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 a21256 2
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
+a21501 1
+anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
 a22489 1
 sosalkino.guru,sosalkino.*##.jvpn-banner
 d22766 1
 a22766 1
 ||pikabu.ru/ajax/*?vlH9h=$xmlhttprequest
+d25120 2
+a28726 3
+! ---
+profinance.ru##.andromeda-spread:style(all: inherit !important)
+profinance.ru##.page-shell:style(padding-top: 0 !important)

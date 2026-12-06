@@ -1,10 +1,13 @@
-diff name:ruadlist lines:118 checksum:c1c5e56eb9
+diff name:ruadlist lines:139 checksum:52aaf412bd
 d4 2
 a5 2
-! Last modified: Sun, 06 Dec 2026 03:52:16 +0000
-! Diff-Path: ../patches/2026.12.6.232.patch#ruadlist
+! Last modified: Sun, 06 Dec 2026 13:16:09 +0000
+! Diff-Path: ../patches/2026.12.6.796.patch#ruadlist
+d282 1
 a309 1
 ||adsveliodev.net^$third-party
+a1607 1
+||digitalcaramel.com^$third-party
 a6439 1
 ||ufouxbwn.com^$third-party
 a6529 1
@@ -23,6 +26,9 @@ d10897 1
 d12274 1
 a12274 1
 ||libertycity.*/img/bg-web-
+a12908 2
+||profinance.ru/aspnet/ads/
+||profinance.ru/aspnet/assets/andromeda/
 a13092 1
 ||rusradio.ru/static/a7-widget.js
 d13498 2
@@ -36,6 +42,10 @@ cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.t
 d14909 1
 d15089 1
 d15277 1
+a15497 1
+profinance.ru##.andromeda-crown
+a16229 1
+rknweb.ru##.btn-help
 d16248 1
 d16273 1
 a16864 1
@@ -62,6 +72,8 @@ d19100 2
 d19250 1
 a19250 1
 kingp2p.top,livep2p.top,p2plive7.top,sixsevens.live##.wrap-overlay
+a19376 1
+profinance.ru##[aria-label^="Реклама"]
 d19519 1
 a19519 2
 tproger.ru##[class^="tp-new-design-"][class*="-posts__"] > div:empty
@@ -74,12 +86,16 @@ edimdoma.ru#?#article > div[class]:-abp-has(> .smi24__informer)
 edimdoma.ru#?#article > div[class]:-abp-has(> [id^="yandex_rtb_"])
 a20783 1
 tproger.ru##aside ~ div:empty
+a21181 1
+mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 a21221 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
 a21248 2
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 d21478 4
+a21497 1
+anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
 a22485 1
 sosalkino.guru,sosalkino.*##.jvpn-banner
 d22724 1
@@ -108,9 +124,14 @@ ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~
 d24350 1
 a24350 1
 ya.ru##section[style*="sectilon-items-count:"]
+d25110 2
 a28086 1
 gamegpu.com,overclockers.ua##a[href*="://msi.gm/"]:style(pointer-events: none !important; color: inherit !important)
 d28653 2
+a28718 3
+profinance.ru##.andromeda-spread:style(all: inherit !important)
+profinance.ru##.page-shell:style(padding-top: 0 !important)
+! ---
 a29536 1
 tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 d29913 1
