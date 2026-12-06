@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Sun, 06 Dec 2026 13:16:09 +0000
-! Diff-Path: ../patches/2026.12.6.796.patch#ruadlist
+! Last modified: Sun, 06 Dec 2026 21:46:19 +0000
+! Diff-Path: ../patches/2026.12.6.1306.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -7899,6 +7899,7 @@ _verified.php?code=*&server=runetki.com
 .viptizer.
 .wasm|$third-party,xmlhttprequest,domain=amt-games.com|~dj19uo012yu4h.cloudfront.net|~lite.boxshot.com|~rbwtech.net
 .xml?v=*&external_subid=$xmlhttprequest
+.xyz/js/pop.js$third-party,script
 /*.*pix.xyz^$script
 /*?pubId=*=branding$third-party,script
 /*PRVD_partnerChat.js
@@ -9129,6 +9130,7 @@ by,~mail.ru,ru,ua##.banner_box
 ##a[onclick*="offergate-amigo"]
 ~reklamka.ru.net##a[onclick*="reklamka.ru.net"]
 ##a[onclick*="trtkp.ru"]
+xyz##body > #ads #adsbox
 net,org##body.branded:not([id]):not([style]) > .ad-branding
 me##body[onfocus*="reloadliveblock"] > #bugoverlay ~ table table[bgcolor="#dbdbdb"] td[bgcolor="#fafafa"]
 me##body[onfocus*="reloadliveblock"] > #bugoverlay ~ table tr > td[height^="9"][bgcolor]
