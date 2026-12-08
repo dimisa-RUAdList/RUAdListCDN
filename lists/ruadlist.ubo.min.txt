@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Tue, 08 Dec 2026 04:14:58 +0000
-! Diff-Path: ../patches/2026.12.8.254.patch#ruadlist
+! Last modified: Tue, 08 Dec 2026 16:32:44 +0000
+! Diff-Path: ../patches/2026.12.8.992.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -16146,6 +16146,7 @@ kulturologia.ru#?#.bordered:-abp-has(> center > [id^="yandex_rtb"])
 ek.ua##.bot-brand
 football24.ru##.bot_banner
 strahnadzor.ua##.bottom > .bnr
+livacha.com##.bottom-0[title*="реклам"]
 slo.ru##.bottom-adv-color
 nn.ru##.bottom-auto-ads
 docs.cntd.ru,m.ua##.bottom-banner
@@ -21716,6 +21717,7 @@ for-ua.info##div[id^="adsfoot"]
 litvek.com##div[id^="adsline"]
 forum.vip-cxema.org##div[id^="adspace"]
 24tv.ua,opennet.me,opennet.ru##div[id^="adv"]
+livacha.com##div[id^="adv-"]
 autolada.ru##div[id^="adv-block"]
 app-s.ru##div[id^="advBox"]
 fontanka.ru,muzika.ru,zakon.kz##div[id^="adv_"]
@@ -28203,8 +28205,8 @@ hdkinozzoro.ru##.jirrua:style(margin-top: 0 !important)
 hdkinozzoro.ru##body:not(#id):style(padding-top: 0 !important)
 ! ---
 ! HDREZKA
-ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
-ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
+ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
+ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
 ! Моносериальные домены HDrezka
 net,org##body.branded:not([id]):not([style]) > #wrapper:not([class]):not([style]):style(margin-top: unset !important)
 ! ---
