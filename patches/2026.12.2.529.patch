@@ -1,8 +1,8 @@
-diff name:ruadlist lines:156 checksum:2cfae64b8c
+diff name:ruadlist lines:165 checksum:974c06cda6
 d4 2
 a5 2
-! Last modified: Wed, 09 Dec 2026 02:29:31 +0000
-! Diff-Path: ../patches/2026.12.9.149.patch#ruadlist
+! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
+! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -105,21 +105,27 @@ a22495 1
 sosalkino.guru,sosalkino.*##.jvpn-banner
 d22734 1
 a22734 1
-/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe)\.bundle\..*$/$script
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
 d22772 1
 a22772 1
-||pikabu.ru/ajax/*?vmH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+a22856 1
+pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22862 2
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > div:empty)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 a22903 1
-/ss3v4kivl3uk?$third-party,xmlhttprequest
+/c0uoveh?$third-party,xmlhttprequest
 d22905 1
 d23032 1
 a23032 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
-a23290 1
+a23290 2
 dzen.ru,sportsdzen.ru##[id*="_R-F-"]
+dzen.ru,sportsdzen.ru##[id*="_R-G-"]
+d23309 1
+a23309 1
+dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
 a23440 1
 vkplay.ru###eva-subnav-alabuga
 a23925 1
@@ -130,10 +136,10 @@ a24237 1
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
 d24360 1
 a24360 1
-ya.ru##html[class*="sectilon_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 d24362 1
 a24362 1
-ya.ru##section[style*="sectilon-items-count:"]
+ya.ru##section[style*="secltion-items-count:"]
 d25122 2
 a28098 1
 gamegpu.com,overclockers.ua##a[href*="://msi.gm/"]:style(pointer-events: none !important; color: inherit !important)
@@ -146,6 +152,9 @@ a28730 3
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 ! ---
+d29213 1
+a29213 1
+dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
 a29548 1
 tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
 d29925 1

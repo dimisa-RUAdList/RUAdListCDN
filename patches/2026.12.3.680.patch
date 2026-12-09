@@ -1,8 +1,8 @@
-diff name:ruadlist lines:128 checksum:2cfae64b8c
+diff name:ruadlist lines:147 checksum:974c06cda6
 d4 2
 a5 2
-! Last modified: Wed, 09 Dec 2026 02:29:31 +0000
-! Diff-Path: ../patches/2026.12.9.149.patch#ruadlist
+! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
+! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -90,24 +90,40 @@ a21717 1
 livacha.com##div[id^="adv-"]
 a22497 1
 sosalkino.guru,sosalkino.*##.jvpn-banner
+d22736 1
+a22736 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
 d22774 1
 a22774 1
-||pikabu.ru/ajax/*?vmH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+a22858 1
+pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22864 2
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > div:empty)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 a22905 1
-/ss3v4kivl3uk?$third-party,xmlhttprequest
+/c0uoveh?$third-party,xmlhttprequest
 d22907 1
 d23034 1
 a23034 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
+a23293 1
+dzen.ru,sportsdzen.ru##[id*="_R-G-"]
+d23312 1
+a23312 1
+dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
 a23443 1
 vkplay.ru###eva-subnav-alabuga
 a24114 1
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 a24241 1
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
+d24364 1
+a24364 1
+ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24366 1
+a24366 1
+ya.ru##section[style*="secltion-items-count:"]
 d25126 2
 a28102 1
 gamegpu.com,overclockers.ua##a[href*="://msi.gm/"]:style(pointer-events: none !important; color: inherit !important)
@@ -120,6 +136,9 @@ a28734 3
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 ! ---
+d29217 1
+a29217 1
+dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
 d29930 1
 d30075 1
 a30075 1

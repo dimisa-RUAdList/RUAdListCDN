@@ -1,8 +1,8 @@
-diff name:ruadlist lines:92 checksum:2cfae64b8c
+diff name:ruadlist lines:111 checksum:974c06cda6
 d4 2
 a5 2
-! Last modified: Wed, 09 Dec 2026 02:29:31 +0000
-! Diff-Path: ../patches/2026.12.9.149.patch#ruadlist
+! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
+! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -64,21 +64,37 @@ a21709 1
 livacha.com##div[id^="adv-"]
 a22489 1
 sosalkino.guru,sosalkino.*##.jvpn-banner
+d22728 1
+a22728 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
 d22766 1
 a22766 1
-||pikabu.ru/ajax/*?vmH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+a22850 1
+pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22857 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 d22894 1
 a22899 1
-/ss3v4kivl3uk?$third-party,xmlhttprequest
+/c0uoveh?$third-party,xmlhttprequest
 d23027 1
 a23027 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
+a23286 1
+dzen.ru,sportsdzen.ru##[id*="_R-G-"]
+d23305 1
+a23305 1
+dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
 a24108 1
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 a24235 1
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
+d24358 1
+a24358 1
+ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24360 1
+a24360 1
+ya.ru##section[style*="secltion-items-count:"]
 d25120 2
 d28195 2
 a28196 2
@@ -88,6 +104,9 @@ a28727 3
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 ! ---
+d29210 1
+a29210 1
+dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
 d30361 1
 a30361 1
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
