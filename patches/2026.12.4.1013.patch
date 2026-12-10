@@ -1,8 +1,8 @@
-diff name:ruadlist lines:130 checksum:1eef5873f6
+diff name:ruadlist lines:158 checksum:23e5fd01b4
 d4 2
 a5 2
-! Last modified: Thu, 10 Dec 2026 06:45:34 +0000
-! Diff-Path: ../patches/2026.12.10.405.patch#ruadlist
+! Last modified: Thu, 10 Dec 2026 23:58:11 +0000
+! Diff-Path: ../patches/2026.12.10.1438.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -16,6 +16,8 @@ a8146 1
 /media/banners/*$domain=~altex.ro|~altstream.online|~furaffinity.net|~trolle.media
 a9131 1
 xyz##body > #ads #adsbox
+a10263 1
+gazeta.press,gazeta.ru##.b_footer_popup_widgets
 a10336 1
 techora.ru##[aria-label="Установить приложение"]
 d10798 1
@@ -30,6 +32,8 @@ a13096 1
 ||rusradio.ru/static/a7-widget.js
 a13434 1
 ||techora.ru/api/display/offer?
+a15185 1
+knigavuhe.org##.-recreativ
 a15500 1
 profinance.ru##.andromeda-crown
 a15692 1
@@ -49,6 +53,10 @@ d17485 1
 d17547 1
 a17986 1
 profinance.ru##.press-inline-ad
+a18425 1
+allboxing.ru##.side-slot
+a18713 1
+allboxing.ru##.strip-wide
 d19103 2
 d19253 1
 a19253 1
@@ -89,8 +97,8 @@ pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22856 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 d22893 1
-a22898 1
-/c0uoveh?$third-party,xmlhttprequest
+a22899 1
+/xho3nc4h9ua?$third-party,xmlhttprequest
 d23026 1
 a23026 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
@@ -99,6 +107,8 @@ dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 d23304 1
 a23304 1
 dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
+a24067 1
+sovsport.ru##a[href^="/goto/"]
 a24107 1
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 a24234 1
@@ -109,11 +119,24 @@ ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~
 d24359 1
 a24359 1
 ya.ru##section[style*="secltion-items-count:"]
+a24535 1
+dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 d25119 2
 d28194 2
 a28195 2
 ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
 ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,rest,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
+d28388 1
+a28388 1
+www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
+d28397 1
+a28397 1
+www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
+a28662 4
+! Piratbit
+! исправление ошибок и косяков оригинальной вёрстки
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
+! ---
 a28726 3
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 profinance.ru##.page-shell:style(padding-top: 0 !important)
@@ -121,6 +144,9 @@ profinance.ru##.page-shell:style(padding-top: 0 !important)
 d29209 1
 a29209 1
 dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
+d29806 1
+a29806 1
+www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 a30336 4
 ! Techora
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
@@ -128,4 +154,6 @@ techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
 d30360 1
 a30360 1
-24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
+24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
+a33405 1
+www.kinopoisk.ru##div[class*="styles_adfoxSpecialPopupModal_"] > div[class*="styles_fixed_"]

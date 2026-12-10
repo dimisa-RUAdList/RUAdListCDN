@@ -1,12 +1,20 @@
-diff name:ruadlist lines:43 checksum:1eef5873f6
+diff name:ruadlist lines:74 checksum:23e5fd01b4
 d4 2
 a5 2
-! Last modified: Thu, 10 Dec 2026 06:45:34 +0000
-! Diff-Path: ../patches/2026.12.10.405.patch#ruadlist
+! Last modified: Thu, 10 Dec 2026 23:58:11 +0000
+! Diff-Path: ../patches/2026.12.10.1438.patch#ruadlist
+a10265 1
+gazeta.press,gazeta.ru##.b_footer_popup_widgets
 a10338 1
 techora.ru##[aria-label="Установить приложение"]
 a13438 1
 ||techora.ru/api/display/offer?
+a15189 1
+knigavuhe.org##.-recreativ
+a18434 1
+allboxing.ru##.side-slot
+a18722 1
+allboxing.ru##.strip-wide
 a19593 1
 techora.ru##[data-house-slot]
 d21309 1
@@ -21,24 +29,47 @@ a22778 1
 a22862 1
 pikabu.ru#?#article:-abp-has(> .story__main > aside)
 d22912 1
-a22912 1
-/c0uoveh?$third-party,xmlhttprequest
+a22913 1
+/xho3nc4h9ua?$third-party,xmlhttprequest
 a23299 1
 dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 d23318 1
 a23318 1
 dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
+a24081 1
+sovsport.ru##a[href^="/goto/"]
 d24373 1
 a24373 1
 ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 d24375 1
 a24375 1
 ya.ru##section[style*="secltion-items-count:"]
+a24551 1
+dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
+d28402 1
+a28402 1
+www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
+d28411 1
+a28411 1
+www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
+a28676 4
+! Piratbit
+! исправление ошибок и косяков оригинальной вёрстки
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
+! ---
 d29226 1
 a29226 1
 dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
+d29823 1
+a29823 1
+www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 a30353 4
 ! Techora
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
+d30377 1
+a30377 1
+24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
+a33422 1
+www.kinopoisk.ru##div[class*="styles_adfoxSpecialPopupModal_"] > div[class*="styles_fixed_"]
