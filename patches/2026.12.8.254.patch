@@ -1,10 +1,19 @@
-diff name:ruadlist lines:37 checksum:974c06cda6
+diff name:ruadlist lines:51 checksum:1eef5873f6
 d4 2
 a5 2
-! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
-! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
+! Last modified: Thu, 10 Dec 2026 06:45:34 +0000
+! Diff-Path: ../patches/2026.12.10.405.patch#ruadlist
+a10338 1
+techora.ru##[aria-label="Установить приложение"]
+a13438 1
+||techora.ru/api/display/offer?
 a16148 1
 livacha.com##.bottom-0[title*="реклам"]
+a19592 1
+techora.ru##[data-house-slot]
+d21308 1
+a21308 1
+games.pikabu.ru,promokod.pikabu.ru,t-j.ru##div[class^="_banner_"]
 a21718 1
 livacha.com##div[id^="adv-"]
 d22738 1
@@ -36,3 +45,8 @@ ac,ag,biz,buzz,by,city,club,co,com,fi,in,ink,kim,la,loan,me,name,net,org,pub,res
 d29224 1
 a29224 1
 dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
+a30351 4
+! Techora
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]

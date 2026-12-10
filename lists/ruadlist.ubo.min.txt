@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
-! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
+! Last modified: Thu, 10 Dec 2026 06:45:34 +0000
+! Diff-Path: ../patches/2026.12.10.405.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -10336,6 +10336,7 @@ inforeactor.ru##.yandex-widget
 2gis.ru,2gis.*###vpn-popup
 2gis.ru,2gis.*##._1nnq5pzj
 24tv.ua##[app-age-gate-card]
+techora.ru##[aria-label="Установить приложение"]
 tass.ru##[class*="Layout_bottom_fixed_"]
 videobel.by##[class*="player-skin-holder-uicomponent__Holder-sc-"]::before
 tass.ru##[data-no-mourning="true"][class^="DesktopLayout_above"]
@@ -13436,6 +13437,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||tdaily.ru/api/ad|$xmlhttprequest
 ||te4h.ru/wp-content/uploads/elbnpo.
 ||tea-online.ru/wp-content/plugins/slider-by-supsystic/
+||techora.ru/api/display/offer?
 ||teksta.org/*.php|
 ||teksta.org/images/adv
 ||telegraf.in.ua/*/images/market_
@@ -19591,6 +19593,7 @@ ringside24.com##[data-gpt-index]:empty
 respawn.media##[data-gtag-analytics="click:ya-market-post-link"]
 vc.ru##[data-gtm*="ponsor"]
 banki.ru##[data-gtm-view*="view_calc_widget_content"]
+techora.ru##[data-house-slot]
 tulapressa.ru##[data-href*="://zen.yandex.ru/"]
 progrib.ru##[data-href*="adbl"]
 softonic.ru##[data-href*="offer_id="]
@@ -21306,7 +21309,7 @@ igromania.ru##div[class^="TopPageBanner_wrap_"]
 vk.com,vk.ru##div[class^="YandexBrowserBanner"]
 yarnovosti.com##div[class^="_5"]
 day.kyiv.ua##div[class^="_ads-"]
-games.pikabu.ru,t-j.ru##div[class^="_banner_"]
+games.pikabu.ru,promokod.pikabu.ru,t-j.ru##div[class^="_banner_"]
 mydash.ru##div[class^="_boticaArea_"]
 tv.starhit.ru##div[class^="_partnerSlot_"]
 t-j.ru##div[class^="_promoGallery_"]
@@ -30353,6 +30356,10 @@ tass.ru##+js(set-attr, video[class*="HLSPlayback_player"], controls, true)
 tass.ru##+js(set-constant, Object.prototype.autoPlay, {})
 tass.ru##[class^="LoopChannelPlayer_wrapper_"] > [role="presentation"]
 tass.ru##[class^="LoopChannelPlayer_wrapper_"] [class^="Centered_box_"]
+! Techora
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
 ! Top Torrentov - torrentov.top
 ! List: 5pornotorrent.net,asiantor.top,cospuri.top,domaha.tv,domahatv.com,domahi.com,domahi.net,ero-torrent.net,forumosexe.top,hottorrent.org,loveporno.net,lovetorrent.net,myporno.top,porevotorrent.net,pornoclassic.top,pornomagnet.top,pornopirat.top,pornospeed.net,pornotorrent.net,pornotorrent.top,pornotrack.net,sex-torrent.net,sexilab.net,sexitorrent.com,sextor.org,sextorrent.top,siterips.top,sukebei.top,torrentic.top,torrentico.top,trahtorrent.net,tubetorrent.net,xtorrent.net,xxx-torrent.net,xxxrip.net,xxxtor.net,xxxtorrent.net
 com,net,org,top,tv##a[href*="/sim/go.php"][onclick^="window.open"][onclick*="/opentorrent/"]:remove-attr(href)

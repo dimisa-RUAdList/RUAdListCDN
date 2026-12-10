@@ -1,8 +1,8 @@
-diff name:ruadlist lines:147 checksum:974c06cda6
+diff name:ruadlist lines:161 checksum:1eef5873f6
 d4 2
 a5 2
-! Last modified: Wed, 09 Dec 2026 16:24:17 +0000
-! Diff-Path: ../patches/2026.12.9.984.patch#ruadlist
+! Last modified: Thu, 10 Dec 2026 06:45:34 +0000
+! Diff-Path: ../patches/2026.12.10.405.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -20,6 +20,8 @@ a8173 1
 /plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
 a9129 1
 xyz##body > #ads #adsbox
+a10334 1
+techora.ru##[aria-label="Установить приложение"]
 d10761 1
 d10797 1
 a10797 2
@@ -32,6 +34,8 @@ a12912 2
 ||profinance.ru/aspnet/assets/andromeda/
 a13096 1
 ||rusradio.ru/static/a7-widget.js
+a13434 1
+||techora.ru/api/display/offer?
 a14536 2
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > a[href^="/oxita/"]
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > div > a[href^="/oxita/"]
@@ -69,6 +73,8 @@ a19256 1
 kingp2p.top,livep2p.top,p2plive7.top,sixsevens.live##.wrap-overlay
 a19382 1
 profinance.ru##[aria-label^="Реклама"]
+a19588 1
+techora.ru##[data-house-slot]
 d20100 1
 a20100 1
 agro-business.com.ua,agronomy.com.ua,alcogolizm.com,anekdot.ru,bitpump.ru,blisch.by,glavagronom.ru,gomel-sat.bz,gre4ka.info,legkopolezno.ru,maw.ru,ozersk74.ru,post-tracker.ru,pravda.if.ua,threatpost.ru,topfile.tj,uamotors.com.ua,yaizakon.com.ua,zhacker.net##a[href*="banner"]
@@ -82,6 +88,9 @@ mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 a21260 2
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
+d21303 1
+a21303 1
+games.pikabu.ru,promokod.pikabu.ru,t-j.ru##div[class^="_banner_"]
 d21405 1
 d21490 4
 a21509 1
@@ -143,6 +152,11 @@ d29930 1
 d30075 1
 a30075 1
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[value="Скачать"]:remove-attr(disabled)
+a30345 4
+! Techora
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
 d30369 1
 a30369 1
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
