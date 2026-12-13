@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Sat, 12 Dec 2026 23:58:15 +0000
-! Diff-Path: ../patches/2026.12.12.1438.patch#ruadlist
+! Last modified: Sun, 13 Dec 2026 13:11:44 +0000
+! Diff-Path: ../patches/2026.12.13.791.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -11428,6 +11428,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||cdn.livetv*.me/html/$subdocument
 ||cdn.livetv*.me/tmp/$subdocument
 ||cdn.muzofon.tech/banner/$image
+||cdn.nemedia.codes/js/player/*/main.js
 ||cdn.net.ru/config.js
 ||cdn.pljs.ru/*/*.xml|$xmlhttprequest
 ||cdn.pljs.ru/b|$xmlhttprequest
@@ -11965,7 +11966,8 @@ igdz1.ru^$script,domain=igdz.ru
 ||hi-fi.ru/bitrix/images/
 ||hi-fi.ru/js/bidding.js
 ||hi-fidelity-forum.com/_partners/
-||hibiny.ru/images/peks/
+||hibiny.ru/js/adfox_
+||hibiny.ru/js/scripts_floorad.js
 ||hideip.me^$script
 ||hideme.ru/images/prx/prx_bnr_
 ||hiex.ru/promo/
@@ -13102,7 +13104,9 @@ igdz1.ru^$script,domain=igdz.ru
 ||rusradio.ru/static/heart-widget.js
 ||russian.fi/include/banners.php
 ||russiandc.com/ebs_show.php?
-||russianfood.com/js/informb_
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
 ||russiatoday.ru/nbc/
 ||russiatoday.ru/static/views/wMainBannerTop.
 ||russpornotube.com/ext/
@@ -13948,6 +13952,7 @@ onlinemusic.com.ua###GoodVane
 cheline.com.ua###IUAfinanceBlock
 samods.ru###LeftBox
 www.i.ua###Premium
+mult-fan.tv###RKN
 7days.ru,vokrug.tv###RutubeFlyroll
 7days.ru###RutubePlayerNews
 urod.ru###Stage
@@ -14092,7 +14097,7 @@ psytests.org,psytests.org.ru###beyond
 delo.ua###bg-brander-promo
 topgame.su###bg_img
 litportal.ru###biblio_book__read > h2
-sdamgia.ru###bigBanner
+russianfood.com,sdamgia.ru###bigBanner
 sportandbets.com###bk-rating-aside
 ndscalc.ru###bkbanner
 cyberinfo.ru###bl_05
@@ -17300,6 +17305,7 @@ asn.in.ua##.lenta > .clear_block + hr
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty)
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty) + tr
 yap.ru,yaplakal.com#?#.lenta > tbody > tr:-abp-has(> .topic-header > .topic-header-parent > .mainpage-rank-container:empty) + tr + tr
+hibiny.ru##.lenta_pca
 asn.in.ua##.lentanewspost > .clear_block + hr
 cubiq.ru##.lets-review-block__aff
 rzd-partner.ru##.lg-banner
@@ -20773,7 +20779,6 @@ losst.pro##aside > .widget_block
 city.ogo.ua,glory-magazine.com.ua##aside > .widget_media_image
 hersonweek.net##aside > .widget_search + .widget_text
 zarlit.com##aside > a > img
-hibiny.ru##aside > a[href="/pek/"]
 versii.if.ua##aside > a[href]:not([href^="/"]):not([href^="https://versii.if.ua"])
 repetit-center.ru##aside > a[href][onclick="return !window.open(this.href)"]
 1hd1080.info,1hd1080tv.info,2hd1080.info,newsbalt.ru,via-midgard.com##aside > a[href][target="_blank"]
@@ -22258,6 +22263,7 @@ slavutich.cn.ua##img[src*="/image/banners/"]
 browserss.ru##img[src*="/images/Banner_"]
 telesputnik.ru##img[src*="/images/ads/"]
 3ddd.ru,itc.ua,mc.today,newsua.ru,profidom.com.ua,smolnarod.ru,ternopoliany.te.ua,thepage.ua,tv-gubernia.ru,ua.news,vmeste.tv,voip.ru,yablor.ru##img[src*="/images/banner"]
+russianfood.com##img[src*="/images/blg."]
 iviche.com##img[src*="/images/commertials/"]
 manutd.ru##img[src*="/images/pari/"]
 upl.ua##img[src*="/images/puma_"]
@@ -27907,6 +27913,9 @@ cinema-hd.ru,doramatv.su,filmshd.vip,goodfilms.su,hdrezka.it,kinoxa.cc,lordfilm.
 click-or-die.ru##.prose a[href]:not([href^="/"]):not([href^="https://click-or-die.ru/"]):style(pointer-events: none !important; color: inherit !important)
 ! ---
 com-x.life##.blur-image:style(filter: none !important)
+! ---
+! исправление ошибок и косяков оригинальной вёрстки
+comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
 ! ---
 conversion.im###mainContainer:style(cursor: auto !important; padding-top: unset !important; background-color: inherit !important)
 ! ---
