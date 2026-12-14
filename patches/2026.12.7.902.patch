@@ -1,8 +1,11 @@
-diff name:ruadlist lines:156 checksum:47f13f7f6b
+diff name:ruadlist lines:184 checksum:dec9827d5e
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 04:58:19 +0000
-! Diff-Path: ../patches/2026.12.14.298.patch#ruadlist
+! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
+! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+d8176 1
+a8176 1
+/plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 a10265 1
 gazeta.press,gazeta.ru##.b_footer_popup_widgets
 a10338 1
@@ -35,6 +38,8 @@ a14991 1
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 a15191 1
 knigavuhe.org##.-recreativ
+a15350 1
+www.kinopoisk.ru##.adfox-slot
 a15562 1
 snob.ru##.article__content__bottom-ad
 a16150 1
@@ -80,19 +85,34 @@ d21415 1
 d21592 1
 a21724 1
 livacha.com##div[id^="adv-"]
+a21999 1
+wifigid.ru##div[style="min-height: 250px;"]
 a22261 1
 russianfood.com##img[src*="/images/blg."]
 d22744 1
-a22744 1
+a22744 2
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
+://dzen.ru/pogoda/$script,xmlhttprequest
+d22748 1
 d22782 1
 a22782 1
-||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 a22866 1
 pikabu.ru#?#article:-abp-has(> .story__main > aside)
+a22877 1
+pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
 a22912 1
 /akod0p?$third-party,xmlhttprequest
 d22916 1
+a23242 8
+! новая версия livejournal.com, временные правила
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
+livejournal.com##div[style^="--ad-groove"]
 a23303 1
 dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 d23322 1
@@ -100,12 +120,15 @@ a23322 1
 dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
 a24085 1
 sovsport.ru##a[href^="/goto/"]
+d24374 1
+a24374 1
+ya.ru##.rythm-feed-ssr
 d24377 1
 a24377 1
-ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secliton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 d24379 1
 a24379 1
-ya.ru##section[style*="secltion-items-count:"]
+ya.ru##section[style*="secliton-items-count:"]
 a24381 1
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 a24382 1
@@ -114,6 +137,8 @@ a24388 1
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 a24555 1
 dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
+a24570 1
+dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
 d27905 3
 a27907 2
 ! исправление ошибок и косяков оригинальной вёрстки
@@ -134,6 +159,9 @@ a28680 4
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
 ! ---
 d28899 2
+d29143 1
+a29143 1
+ya.ru###feed-ssr
 d29230 1
 a29230 1
 dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]

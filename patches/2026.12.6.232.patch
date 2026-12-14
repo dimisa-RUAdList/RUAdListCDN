@@ -1,8 +1,8 @@
-diff name:ruadlist lines:200 checksum:47f13f7f6b
+diff name:ruadlist lines:228 checksum:dec9827d5e
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 04:58:19 +0000
-! Diff-Path: ../patches/2026.12.14.298.patch#ruadlist
+! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
+! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -11,6 +11,9 @@ a1608 1
 d4410 1
 a7901 1
 .xyz/js/pop.js$third-party,script
+d8175 1
+a8175 1
+/plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 a9131 1
 xyz##body > #ads #adsbox
 a10263 1
@@ -49,6 +52,8 @@ a14986 1
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 a15186 1
 knigavuhe.org##.-recreativ
+a15345 1
+www.kinopoisk.ru##.adfox-slot
 a15501 1
 profinance.ru##.andromeda-crown
 a15556 1
@@ -110,24 +115,39 @@ anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
 d21579 1
 a21711 1
 livacha.com##div[id^="adv-"]
+a21986 1
+wifigid.ru##div[style="min-height: 250px;"]
 a22248 1
 russianfood.com##img[src*="/images/blg."]
 d22731 1
-a22731 1
+a22731 2
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob)\.bundle\..*$/$script
+://dzen.ru/pogoda/$script,xmlhttprequest
+d22735 1
 d22769 1
 a22769 1
-||pikabu.ru/ajax/*?vnH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 a22853 1
 pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22860 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
+a22863 1
+pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
 d22897 1
 a22899 1
 /akod0p?$third-party,xmlhttprequest
 d23030 1
 a23030 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
+a23228 8
+! новая версия livejournal.com, временные правила
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
+livejournal.com##div[style^="--ad-groove"]
 a23289 1
 dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 d23308 1
@@ -139,12 +159,15 @@ a24111 1
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 a24238 1
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
+d24358 1
+a24358 1
+ya.ru##.rythm-feed-ssr
 d24361 1
 a24361 1
-ya.ru##html[class*="secltion_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secliton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 d24363 1
 a24363 1
-ya.ru##section[style*="secltion-items-count:"]
+ya.ru##section[style*="secliton-items-count:"]
 a24365 1
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 a24366 1
@@ -153,6 +176,8 @@ a24372 1
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 a24539 1
 dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
+a24554 1
+dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
 d25123 2
 d27891 3
 a27893 2
@@ -178,6 +203,9 @@ profinance.ru##.andromeda-spread:style(all: inherit !important)
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 ! ---
 d28882 2
+d29126 1
+a29126 1
+ya.ru###feed-ssr
 d29213 1
 a29213 1
 dzen.ru,sportsdzen.ru##div[class^="news-"] [style*="margin-top: 0px; height: max"]
