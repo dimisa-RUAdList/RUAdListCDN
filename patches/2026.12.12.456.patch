@@ -1,8 +1,8 @@
-diff name:ruadlist lines:84 checksum:dec9827d5e
+diff name:ruadlist lines:104 checksum:d38f65d2e9
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
-! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+! Last modified: Tue, 15 Dec 2026 16:40:51 +0000
+! Diff-Path: ../patches/2026.12.15.1000.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
@@ -25,14 +25,21 @@ mult-fan.tv###RKN
 d14095 1
 a14095 1
 russianfood.com,sdamgia.ru###bigBanner
+a14991 1
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 a15351 1
 www.kinopoisk.ru##.adfox-slot
 a15563 1
 snob.ru##.article__content__bottom-ad
+d16111 1
+a16111 1
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 a17085 1
 snob.ru##.in-content-ad-slot
 a17302 1
 hibiny.ru##.lenta_pca
+a19046 1
+varlamov.me##.varlamovBanner
 d20776 1
 d21591 1
 a21999 1
@@ -47,12 +54,16 @@ a22782 1
 ||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 a22878 1
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
-a23243 8
+d22914 1
+a22917 1
+/papk1bctlkst?$third-party,xmlhttprequest
+a23243 9
 ! новая версия livejournal.com, временные правила
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
@@ -73,10 +84,19 @@ a24391 1
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 a24574 1
 dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
+a27504 1
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
+d27556 1
+a27556 1
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+d27588 1
 a27908 3
 ! исправление ошибок и косяков оригинальной вёрстки
 comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
 ! ---
+a28508 2
+! new
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 d28903 2
 d29147 1
 a29147 1

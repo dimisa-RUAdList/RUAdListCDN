@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
-! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+! Last modified: Tue, 15 Dec 2026 16:40:51 +0000
+! Diff-Path: ../patches/2026.12.15.1000.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -14994,6 +14994,7 @@ gamegpu.com,hi.dn.ua,slavinfo.dn.ua###sp-top-banners
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([aria-label^="Вам видны"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([data-testid="feed_replaced_item_notify_modal"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 rebill.me###space
 rebill.me###space + a[target="_blank"]
 31tv.ru###special-link
@@ -16115,7 +16116,7 @@ facenews.ua##.bnblock
 1istochnik.ru##.bnbox
 newdaynews.ru#?#.bnd-cnt:-abp-has(> [class] > b:-abp-contains(Новости партнеров))
 spbit.ru##.bnnr
-apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru##.bnr
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 splkirov.ru##.bnr-2horizontal
 newauto.kz##.bnr-tall
 punkt-a.info##.bnr-top
@@ -19053,6 +19054,7 @@ vitaportal.ru##.vHeight300
 batsa.me,express-novosti.ru##.v_adv
 val.ua##.val-external__top-banner
 val.ua##.val-sidebar
+varlamov.me##.varlamovBanner
 loveradio.ru##.vbanners
 upl.ua##.vbet-mid
 myshave.ru##.vbmenu_popup + div[align="center"]:not([id]):not([class])
@@ -22921,10 +22923,10 @@ $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
-/akod0p?$third-party,xmlhttprequest
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
+/papk1bctlkst?$third-party,xmlhttprequest
 /vast/ad-rotator/*
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party
@@ -23256,6 +23258,7 @@ livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
@@ -27524,6 +27527,7 @@ spletnik.ru##.z-adblock-message
 /*.js|$script,~third-party,domain=cyberpedia.su|infopedia.su|lektsii.org|megaobuchalka.ru|poisk-ru.ru|studopedia.info|studopedia.net|studopedia.org|studopedia.su
 /a-detector/$domain=docfilms.info|green-teatv.com|vesjoloevideo.ru
 /adsblocker.js$script,domain=jakondo.ru
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
 /fck-ab-code.js$domain=the-office.su
 /ggl/*$script,~third-party,domain=lektsii.org|megaobuchalka.ru|mydocx.ru|studopedia.com.ua|studopedia.net|studopedia.org|studopedia.ru|studopedia.su
 /help?ajax=1&name=about_cookie$xmlhttprequest,domain=reshuent.ru|sdamgia.ru
@@ -27575,7 +27579,7 @@ zazloo.ru##div[style="background: darkorange; padding: 10px;"]
 filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech##.remove-sda-wrap
 rt02.ru##img[alt*="реклам"]
 onliner.by##img[src="https://content.onliner.by/news/1100x5616/eb7d2f564b229c0da9f39ec11eb7d529.png"]
-yummyani.me##img[src^="/assets/AdBlock"]
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
 au-ok.com##p[style="border:3px solid #C1FF0A;background-color:#d5d5d1;padding:10px;"]
 adblock.turtlecute.org##section ._bg-orange
 forums.overclockers.ru##tr > td[nowrap="nowrap"][style^="color: red;"][style$="font-weight: bold"]
@@ -27607,7 +27611,6 @@ forums.overclockers.ru##tr > td[nowrap="nowrap"][style^="color: red;"][style$="f
 ||webwintop.ru/wp-content/plugins/$script
 ||yagramotniy.ru/templates/edv/js/_extra/
 ||yootv.online/assets/js/player/counter.js
-||yummyani.me/assets/AdBlock
 ! - Против "бесконечной загрузки страниц" -------------------------------------
 !#infiload.bookmark
 @@||a.republer.com^$third-party,script,domain=~paparazzi.ru|~zvezdi.ru
@@ -28531,6 +28534,8 @@ www.livejournal.com##.mainpage > div[class]:style(min-height: 0 !important)
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.mdspost > div[class]:style(min-height: 0 !important)
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##.s-layout > div[class]:style(min-height: 0 !important)
 livejournal.com,olegmakarenko.ru,periskop.su,shakko.ru,shiro-kino.ru,vadimrazumov.ru##header > div[class]:style(min-height: 0 !important)
+! new
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 ! ---
 liveresult.ru##.main:style(margin-top: 0 !important)
 ! ---

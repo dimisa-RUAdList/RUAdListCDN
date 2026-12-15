@@ -1,8 +1,8 @@
-diff name:ruadlist lines:241 checksum:dec9827d5e
+diff name:ruadlist lines:257 checksum:d38f65d2e9
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
-! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+! Last modified: Tue, 15 Dec 2026 16:40:51 +0000
+! Diff-Path: ../patches/2026.12.15.1000.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d282 1
@@ -48,8 +48,9 @@ d14037 1
 d14091 1
 a14091 1
 russianfood.com,sdamgia.ru###bigBanner
-a14986 1
+a14986 2
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 a15186 1
 knigavuhe.org##.-recreativ
 a15345 1
@@ -60,6 +61,9 @@ a15556 1
 snob.ru##.article__content__bottom-ad
 a15693 1
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
+d16103 1
+a16103 1
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 a16143 1
 livacha.com##.bottom-0[title*="реклам"]
 a16233 1
@@ -89,6 +93,8 @@ a18426 1
 allboxing.ru##.side-slot
 a18714 1
 allboxing.ru##.strip-wide
+a19036 1
+varlamov.me##.varlamovBanner
 a19045 1
 gamegpu.com##.vendor-banner-container
 d19104 2
@@ -147,17 +153,18 @@ pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
 a22860 1
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
 d22894 1
-a22896 1
-/akod0p?$third-party,xmlhttprequest
+a22899 1
+/papk1bctlkst?$third-party,xmlhttprequest
 d23027 1
 a23027 1
 ! домены: hdrezka.ag,hdrezka.buzz,hdrezka.city,hdrezka.club,hdrezka.co,hdrezka.in,hdrezka.ink,hdrezka.loan,hdrezka.me,hdrezka.name,hdrezka.rest,hdrezka.run,hdrezka.sb,hdrezka.sh,hdrezka.today,hdrezka.tv,hdrezka.vip,hdrezka.website,hdrezka.win,hdrezkapez.org,hdrezkapzm.org,hdrezkawer.org,kinopub.me,rezka-ua.tv,rezka.ag,rezkery.com,rezkify.com
-a23225 8
+a23225 9
 ! новая версия livejournal.com, временные правила
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
@@ -192,6 +199,12 @@ dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 a24551 1
 dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
 d25120 2
+a27483 1
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
+d27535 1
+a27535 1
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+d27567 1
 d27888 3
 a27890 2
 ! исправление ошибок и косяков оригинальной вёрстки
@@ -206,6 +219,9 @@ www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
 d28398 1
 a28398 1
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
+a28491 2
+! new
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 a28663 4
 ! Piratbit
 ! исправление ошибок и косяков оригинальной вёрстки

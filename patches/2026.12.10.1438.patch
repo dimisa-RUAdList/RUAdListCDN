@@ -1,8 +1,8 @@
-diff name:ruadlist lines:108 checksum:dec9827d5e
+diff name:ruadlist lines:124 checksum:d38f65d2e9
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
-! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+! Last modified: Tue, 15 Dec 2026 16:40:51 +0000
+! Diff-Path: ../patches/2026.12.15.1000.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
@@ -27,12 +27,16 @@ d14043 1
 d14097 1
 a14097 1
 russianfood.com,sdamgia.ru###bigBanner
-a14992 1
+a14992 2
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 a15352 1
 www.kinopoisk.ru##.adfox-slot
 a15564 1
 snob.ru##.article__content__bottom-ad
+d16112 1
+a16112 1
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 d16418 1
 d16790 1
 d16813 1
@@ -43,6 +47,8 @@ snob.ru##.in-content-ad-slot
 d17129 1
 a17306 1
 hibiny.ru##.lenta_pca
+a19050 1
+varlamov.me##.varlamovBanner
 a19059 1
 gamegpu.com##.vendor-banner-container
 d19354 1
@@ -65,15 +71,16 @@ a22785 1
 ||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 a22881 1
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
-a22916 1
-/akod0p?$third-party,xmlhttprequest
+a22919 1
+/papk1bctlkst?$third-party,xmlhttprequest
 d22921 1
-a23246 8
+a23246 9
 ! новая версия livejournal.com, временные правила
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
@@ -94,10 +101,19 @@ a24394 1
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 a24577 1
 dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
+a27507 1
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
+d27559 1
+a27559 1
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+d27591 1
 d27912 3
 a27914 2
 ! исправление ошибок и косяков оригинальной вёрстки
 comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
+a28515 2
+! new
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 d28910 2
 d29154 1
 a29154 1

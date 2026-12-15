@@ -1,13 +1,20 @@
-diff name:ruadlist lines:42 checksum:dec9827d5e
+diff name:ruadlist lines:62 checksum:d38f65d2e9
 d4 2
 a5 2
-! Last modified: Mon, 14 Dec 2026 22:19:33 +0000
-! Diff-Path: ../patches/2026.12.14.1339.patch#ruadlist
+! Last modified: Tue, 15 Dec 2026 16:40:51 +0000
+! Diff-Path: ../patches/2026.12.15.1000.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
+a14996 1
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 a15356 1
 www.kinopoisk.ru##.adfox-slot
+d16117 1
+a16117 1
+apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
+a19054 1
+varlamov.me##.varlamovBanner
 a22005 1
 wifigid.ru##div[style="min-height: 250px;"]
 a22751 1
@@ -18,12 +25,16 @@ a22789 1
 ||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
 a22885 1
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
-a23250 8
+d22921 1
+a22924 1
+/papk1bctlkst?$third-party,xmlhttprequest
+a23250 9
 ! новая версия livejournal.com, временные правила
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
@@ -38,6 +49,15 @@ a24389 1
 ya.ru##section[style*="secliton-items-count:"]
 a24584 1
 dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
+a27514 1
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
+d27566 1
+a27566 1
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+d27598 1
+a28521 2
+! new
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 d29158 1
 a29158 1
 ya.ru###feed-ssr
