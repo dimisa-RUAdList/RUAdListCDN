@@ -1,8 +1,12 @@
-diff name:ruadlist lines:25 checksum:b12b7bbb5a
+diff name:ruadlist lines:52 checksum:524add1946
 d4 2
 a5 2
-! Last modified: Wed, 16 Dec 2026 07:58:55 +0000
-! Diff-Path: ../patches/2026.12.16.478.patch#ruadlist
+! Last modified: Wed, 16 Dec 2026 18:51:56 +0000
+! Diff-Path: ../patches/2026.12.16.1131.patch#ruadlist
+a10361 1
+amd.online##body > .amd-cards-modal-overlay
+a10442 1
+||amd.online/templates/*/js/omega-banner.js
 a14996 1
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 d16118 1
@@ -10,11 +14,29 @@ a16118 1
 apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 a19055 1
 varlamov.me##.varlamovBanner
+d22753 1
+a22753 1
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob|mod)\.bundle\..*$/$script
+d22791 1
+a22791 1
+||pikabu.ru/ajax/*?voH8h=$xmlhttprequest
 d22924 1
 a22927 1
 /papk1bctlkst?$third-party,xmlhttprequest
+a23254 1
+livejournal.com##.layout__rail
 a23258 1
 livejournal.com##div[class*="_ad "][class*="vertical"]
+a23323 1
+dzen.ru,sportsdzen.ru##[id*="_R-H-"]
+a24097 1
+sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
+d24398 1
+a24398 1
+ya.ru##html[class*="secllton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24400 1
+a24400 1
+ya.ru##section[style*="secllton-items-count:"]
 a27526 1
 /assets/AdBlock$domain=yummy-ani.me|yummyani.me
 d27578 1
@@ -24,3 +46,8 @@ d27610 1
 a28533 2
 ! new
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
+a29913 1
+rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
+d30201 1
+a30201 1
+embed.smotrim.ru,gofrag.ru,radiosputnik.ru,rbc.ru,videobel.by##video:remove-attr(autoplay)

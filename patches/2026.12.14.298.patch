@@ -1,11 +1,15 @@
-diff name:ruadlist lines:62 checksum:b12b7bbb5a
+diff name:ruadlist lines:78 checksum:524add1946
 d4 2
 a5 2
-! Last modified: Wed, 16 Dec 2026 07:58:55 +0000
-! Diff-Path: ../patches/2026.12.16.478.patch#ruadlist
+! Last modified: Wed, 16 Dec 2026 18:51:56 +0000
+! Diff-Path: ../patches/2026.12.16.1131.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
+a10361 1
+amd.online##body > .amd-cards-modal-overlay
+a10442 1
+||amd.online/templates/*/js/omega-banner.js
 a14996 1
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 a15356 1
@@ -17,19 +21,22 @@ a19054 1
 varlamov.me##.varlamovBanner
 a22005 1
 wifigid.ru##div[style="min-height: 250px;"]
-a22751 1
+d22751 1
+a22751 2
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob|mod)\.bundle\..*$/$script
 ://dzen.ru/pogoda/$script,xmlhttprequest
 d22755 1
 d22789 1
 a22789 1
-||pikabu.ru/ajax/*?voH9h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH8h=$xmlhttprequest
 a22885 1
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
 d22921 1
 a22924 1
 /papk1bctlkst?$third-party,xmlhttprequest
-a23250 9
+a23250 10
 ! новая версия livejournal.com, временные правила
+livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 livejournal.com##div[class$="_banner"]
@@ -38,15 +45,19 @@ livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
+a23312 1
+dzen.ru,sportsdzen.ru##[id*="_R-H-"]
+a24086 1
+sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
 d24384 1
 a24384 1
 ya.ru##.rythm-feed-ssr
 d24387 1
 a24387 1
-ya.ru##html[class*="secliton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secllton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 d24389 1
 a24389 1
-ya.ru##section[style*="secliton-items-count:"]
+ya.ru##section[style*="secllton-items-count:"]
 a24584 1
 dzen.ru##div[class*=" Advert"][class*="fullScreenContainer"]
 a27514 1
@@ -61,3 +72,8 @@ livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 d29158 1
 a29158 1
 ya.ru###feed-ssr
+a29901 1
+rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
+d30189 1
+a30189 1
+embed.smotrim.ru,gofrag.ru,radiosputnik.ru,rbc.ru,videobel.by##video:remove-attr(autoplay)
