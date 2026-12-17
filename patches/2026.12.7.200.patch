@@ -1,8 +1,8 @@
-diff name:ruadlist lines:232 checksum:0a09aa9553
+diff name:ruadlist lines:242 checksum:7e0d136bfc
 d4 2
 a5 2
-! Last modified: Thu, 17 Dec 2026 07:07:46 +0000
-! Diff-Path: ../patches/2026.12.17.427.patch#ruadlist
+! Last modified: Thu, 17 Dec 2026 14:13:19 +0000
+! Diff-Path: ../patches/2026.12.17.853.patch#ruadlist
 a244 1
 ||adlook.online^$third-party
 d4410 1
@@ -79,6 +79,8 @@ a18434 1
 allboxing.ru##.side-slot
 a18722 1
 allboxing.ru##.strip-wide
+a19004 1
+knigavuhe.org##.type_recreativ
 a19044 1
 varlamov.me##.varlamovBanner
 a19053 1
@@ -116,13 +118,14 @@ a22740 2
 d22744 1
 d22778 1
 a22778 1
-||pikabu.ru/ajax/*?voH8h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH7h=$xmlhttprequest
 a22862 1
 pikabu.ru#?#article:-abp-has(> .story__main > aside)
 a22869 1
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] > span:empty)
-a22872 1
+a22872 2
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
+pikabu.ru#?#article:-abp-has(> .story__main > template)
 d22906 1
 a22911 1
 /papk1bctlkst?$third-party,xmlhttprequest
@@ -146,10 +149,17 @@ dzen.ru,sportsdzen.ru##[id*="_R-H-"]
 d23317 1
 a23317 1
 dzen.ru,sportsdzen.ru##div[class^="news-"][class*="_banner"]
+a24069 2
+sovsport.ru##[aria-label="Бонусы и фрибеты"]
+sovsport.ru##[aria-labelledby*="betting"]
+a24070 1
+sovsport.ru##[data-bookmakers-rating]
 a24072 1
 sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
 a24080 1
 sovsport.ru##a[href^="/goto/"]
+a24088 1
+sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 a24120 1
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 a24247 1

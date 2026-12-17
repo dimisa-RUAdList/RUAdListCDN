@@ -1,8 +1,8 @@
-diff name:ruadlist lines:140 checksum:0a09aa9553
+diff name:ruadlist lines:150 checksum:7e0d136bfc
 d4 2
 a5 2
-! Last modified: Thu, 17 Dec 2026 07:07:46 +0000
-! Diff-Path: ../patches/2026.12.17.427.patch#ruadlist
+! Last modified: Thu, 17 Dec 2026 14:13:19 +0000
+! Diff-Path: ../patches/2026.12.17.853.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
@@ -51,6 +51,8 @@ snob.ru##.in-content-ad-slot
 d17129 1
 a17306 1
 hibiny.ru##.lenta_pca
+a19010 1
+knigavuhe.org##.type_recreativ
 a19050 1
 varlamov.me##.varlamovBanner
 a19059 1
@@ -74,9 +76,10 @@ a22747 2
 d22751 1
 d22785 1
 a22785 1
-||pikabu.ru/ajax/*?voH8h=$xmlhttprequest
-a22881 1
+||pikabu.ru/ajax/*?voH7h=$xmlhttprequest
+a22881 2
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
+pikabu.ru#?#article:-abp-has(> .story__main > template)
 a22919 1
 /papk1bctlkst?$third-party,xmlhttprequest
 d22921 1
@@ -93,8 +96,15 @@ livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
 a23308 1
 dzen.ru,sportsdzen.ru##[id*="_R-H-"]
+a24079 2
+sovsport.ru##[aria-label="Бонусы и фрибеты"]
+sovsport.ru##[aria-labelledby*="betting"]
+a24080 1
+sovsport.ru##[data-bookmakers-rating]
 a24082 1
 sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
+a24099 1
+sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 d24380 1
 a24380 1
 ya.ru##.rythm-feed-ssr

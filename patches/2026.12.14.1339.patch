@@ -1,8 +1,8 @@
-diff name:ruadlist lines:52 checksum:0a09aa9553
+diff name:ruadlist lines:63 checksum:7e0d136bfc
 d4 2
 a5 2
-! Last modified: Thu, 17 Dec 2026 07:07:46 +0000
-! Diff-Path: ../patches/2026.12.17.427.patch#ruadlist
+! Last modified: Thu, 17 Dec 2026 14:13:19 +0000
+! Diff-Path: ../patches/2026.12.17.853.patch#ruadlist
 a10361 1
 amd.online##body > .amd-cards-modal-overlay
 a10442 1
@@ -12,6 +12,8 @@ vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-h
 d16118 1
 a16118 1
 apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
+a19015 1
+knigavuhe.org##.type_recreativ
 a19055 1
 varlamov.me##.varlamovBanner
 d22753 1
@@ -19,7 +21,9 @@ a22753 1
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|mode|mobe|mob|mod)\.bundle\..*$/$script
 d22791 1
 a22791 1
-||pikabu.ru/ajax/*?voH8h=$xmlhttprequest
+||pikabu.ru/ajax/*?voH7h=$xmlhttprequest
+a22888 1
+pikabu.ru#?#article:-abp-has(> .story__main > template)
 d22924 1
 a22927 1
 /papk1bctlkst?$third-party,xmlhttprequest
@@ -29,8 +33,15 @@ a23258 1
 livejournal.com##div[class*="_ad "][class*="vertical"]
 a23323 1
 dzen.ru,sportsdzen.ru##[id*="_R-H-"]
+a24094 2
+sovsport.ru##[aria-label="Бонусы и фрибеты"]
+sovsport.ru##[aria-labelledby*="betting"]
+a24095 1
+sovsport.ru##[data-bookmakers-rating]
 a24097 1
 sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
+a24114 1
+sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 d24398 1
 a24398 1
 ya.ru##html[class*="secllton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
