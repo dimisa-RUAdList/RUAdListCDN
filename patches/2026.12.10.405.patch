@@ -1,8 +1,8 @@
-diff name:ruadlist lines:181 checksum:ad36c63e9e
+diff name:ruadlist lines:191 checksum:a385af57e4
 d4 2
 a5 2
-! Last modified: Fri, 18 Dec 2026 11:09:59 +0000
-! Diff-Path: ../patches/2026.12.18.669.patch#ruadlist
+! Last modified: Fri, 18 Dec 2026 16:44:22 +0000
+! Diff-Path: ../patches/2026.12.18.1004.patch#ruadlist
 d8176 1
 a8176 1
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
@@ -10,6 +10,8 @@ a10265 1
 gazeta.press,gazeta.ru##.b_footer_popup_widgets
 a10360 1
 amd.online##body > .amd-cards-modal-overlay
+a10383 1
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##div[class*="detail"][class*="video-recommendation"]
 a10441 1
 ||amd.online/templates/*/js/omega-banner.js
 d10801 1
@@ -46,6 +48,8 @@ d16110 1
 a16110 1
 apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
 d16416 1
+a16584 1
+pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
 d16788 1
 d16811 1
 a16811 1
@@ -175,6 +179,12 @@ a30048 1
 d30174 1
 a30174 1
 embed.smotrim.ru,gofrag.ru,radiosputnik.ru,rbc.ru,videobel.by##video:remove-attr(autoplay)
+a30243 5
+! Independent Media
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##+js(set, Object.prototype.autoplay, undefined)
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.horizontal-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vertical-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vjs-loading-spinner
 d30386 1
 a30386 1
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)

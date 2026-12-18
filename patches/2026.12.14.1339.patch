@@ -1,10 +1,12 @@
-diff name:ruadlist lines:63 checksum:ad36c63e9e
+diff name:ruadlist lines:73 checksum:a385af57e4
 d4 2
 a5 2
-! Last modified: Fri, 18 Dec 2026 11:09:59 +0000
-! Diff-Path: ../patches/2026.12.18.669.patch#ruadlist
+! Last modified: Fri, 18 Dec 2026 16:44:22 +0000
+! Diff-Path: ../patches/2026.12.18.1004.patch#ruadlist
 a10361 1
 amd.online##body > .amd-cards-modal-overlay
+a10384 1
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##div[class*="detail"][class*="video-recommendation"]
 a10442 1
 ||amd.online/templates/*/js/omega-banner.js
 a14996 1
@@ -12,6 +14,8 @@ vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-h
 d16118 1
 a16118 1
 apostrophe.ua,bitcryptonews.ru,info24.ru,news.ru,ogolosha.ua,turizm.ru,varlamov.me##.bnr
+a16591 1
+pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
 a19015 1
 knigavuhe.org##.type_recreativ
 a19055 1
@@ -62,3 +66,9 @@ rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 d30201 1
 a30201 1
 embed.smotrim.ru,gofrag.ru,radiosputnik.ru,rbc.ru,videobel.by##video:remove-attr(autoplay)
+a30270 5
+! Independent Media
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##+js(set, Object.prototype.autoplay, undefined)
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.horizontal-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vertical-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vjs-loading-spinner
