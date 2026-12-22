@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Tue, 22 Dec 2026 03:50:20 +0000
-! Diff-Path: ../patches/2026.12.22.230.patch#ruadlist
+! Last modified: Tue, 22 Dec 2026 11:22:50 +0000
+! Diff-Path: ../patches/2026.12.22.682.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -21257,7 +21257,7 @@ finobzor.ru,politobzor.net,topcor.ru,topwar.ru,warfiles.ru##div[class*="ya"][cla
 finobzor.ru,politobzor.net,topcor.ru,topwar.ru,warfiles.ru##div[class*="ya"][class*="news"]
 topcraft.ru##div[class*="zebra"]
 bhf.su##div[class=""][style=""] > noindex
-meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(> em > a[href^="https://naruzhu.click/"])
+meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(em > a[href][target="_blank"])
 sport-express.net,sport-express.ru##div[class="clearfix mb_10"]
 9tv.co.il##div[class="content_group i_frame"]
 electric-house.ru##div[class="forumbg_star"]
@@ -22896,7 +22896,7 @@ pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :empty ~ div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ span)
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
-pikabu.ru#?#article:-abp-has(> .story__main > template)
+pikabu.ru#?#article:-abp-has(> .story__main template)
 pikabu.ru#?#article:-abp-has(> .story__main:not(:-abp-has(*)))
 kp.kg,kp.kz,kp.ru,md.kp.media#?#body > #app div:-abp-properties(background-color: rgb(225, 231, 235))
 sdamgia.ru##center > div[id][style]
@@ -24414,12 +24414,13 @@ www.ukr.net##[data-report-ad-id]
 @@://yandex.ru/|$generichide
 @@||yandex.ru/ads/system/adsdk.js|$script,domain=yandex.ru
 ya.ru##.i-mini-bem[class*="banner"]
+ya.ru##.masonry-feed
 ya.ru##.rythm-feed-ssr
 ya.ru##body > div[data-hydration-id] > [href^="https://yabs.yandex.ru/count/"] + div
 ya.ru##body > div[data-hydration-id] > div > [src^="https://yabs.yandex.ru/count/"] + div
-ya.ru##html[class*="secllton_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+ya.ru##html[class*="secllten_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
 ya.ru##section[class^="reaso"]
-ya.ru##section[style*="secllton-items-count:"]
+ya.ru##section[style*="secllten-items-count:"]
 ya.ru##ul[class*="-section__list"]
 ya.ru,yandex.ru,yandex.*##.AdvProductGallery
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
@@ -24508,9 +24509,11 @@ alice.yandex.ru,alice.yandex.*##.MessageBubble-Container_component_futurisAdOnly
 disk.yandex.ru,disk.yandex.*##.awaps__banner
 disk.yandex.ru,disk.yandex.*##.software-header-promo
 disk.yandex.ru,disk.yandex.*##.top-direct-line
+disk.yandex.ru,disk.yandex.*##[target][class*="fullscreen-banner"]
 disk.yandex.ru,disk.yandex.*##a[href][style*="storage.mds.yandex.net/get-bstor/"]
 disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
 disk.yandex.ru,disk.yandex.*##div[class^="direct"]:not([class^="directory-content"])
+disk.yandex.ru,disk.yandex.*##div[class^="direct-public"]
 docviewer.yandex.ru,docviewer.yandex.*##.js-doc-html > div[class^="pages_"] > div[class]:empty
 docviewer.yandex.ru,docviewer.yandex.*##.with-bottom-direct > div[class] > div[class]:empty
 eda.yandex.ru##[data-testid="open-advert-modal-button"]
@@ -29211,10 +29214,6 @@ afisha.yandex.ru##[style^="width:"][style*="100%;"][style*="height:"][style*="24
 afisha.yandex.ru##[style^="width:"][style*="100%;"][style*="height:"][style*="250px;"][style*="display:"][style*="block;"]:empty
 afisha.yandex.ru##header + div > div:style(height: auto !important)
 ! ---
-! диск
-disk.yandex.by,disk.yandex.com,disk.yandex.kz,disk.yandex.ru,disk.yandex.uz##[target][class*="fullscreen-banner"]
-disk.yandex.by,disk.yandex.com,disk.yandex.kz,disk.yandex.ru,disk.yandex.uz##div[class^="direct-public"]
-! ---
 ! дзен
 ! главная
 dzen.ru##[class*="CardRtb"]
@@ -30170,6 +30169,7 @@ game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorka
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##br + div[id]:style(height: auto !important)
 cosplay-porn.*,fap-guru.*,mult-porno.*,sex-studentki.*##+js(remove-node-text, script, /initTeasers|initVads/)
 cosplay-porn.*,fap-guru.*,mult-porno.*,sex-studentki.*##+js(set-cookie-reload, is_age_verified, 1)
+disk.yandex.*##.public__root:style(padding-right: inherit !important)
 disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !important)
 disk.yandex.ru,disk.yandex.*##+js(remove-class, has-fullscreen-banner|has-right-direct, .public__root, stay)
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##div#body_container:style(top: 0 !important; position: absolute !important; margin-top: 0 !important; margin-bottom: 0 !important; min-width: 99.7% !important)

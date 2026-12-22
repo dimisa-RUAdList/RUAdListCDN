@@ -1,8 +1,8 @@
-diff name:ruadlist lines:69 checksum:27ee1b5dd4
+diff name:ruadlist lines:86 checksum:f0d354849e
 d4 2
 a5 2
-! Last modified: Tue, 22 Dec 2026 03:50:20 +0000
-! Diff-Path: ../patches/2026.12.22.230.patch#ruadlist
+! Last modified: Tue, 22 Dec 2026 11:22:50 +0000
+! Diff-Path: ../patches/2026.12.22.682.patch#ruadlist
 a4199 1
 ||net-teaser.com^$third-party
 a9568 1
@@ -28,6 +28,9 @@ knigavuhe.org##.type_recreativ
 a19109 1
 appstorrent.ru##.view-strip
 d19925 1
+d21253 1
+a21253 1
+meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(em > a[href][target="_blank"])
 a22012 1
 yakutia-daily.ru##div[style="min-height: 320px"]
 d22783 2
@@ -35,7 +38,7 @@ d22795 1
 a22795 1
 ||pikabu.ru/ajax/*?voH6h=$xmlhttprequest
 a22892 1
-pikabu.ru#?#article:-abp-has(> .story__main > template)
+pikabu.ru#?#article:-abp-has(> .story__main template)
 a22926 1
 /ad-rotator/pause-roll.json
 a23010 1
@@ -52,15 +55,29 @@ a24122 1
 sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 a24302 1
 sports.ru##div[class^="navigation"][class*="banner"]
+a24402 1
+ya.ru##.masonry-feed
+d24406 1
+a24406 1
+ya.ru##html[class*="secllten_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24408 1
+a24408 1
+ya.ru##section[style*="secllten-items-count:"]
 a24426 4
 yandex.*###content-feed
 yandex.*##.content-feed-ssr
 yandex.*##.promo-fab
 yandex.*##div[class^="main-home-"][class$="__wrapper"]
+a24492 1
+disk.yandex.ru,disk.yandex.*##[target][class*="fullscreen-banner"]
 a24493 1
 disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
+a24494 1
+disk.yandex.ru,disk.yandex.*##div[class^="direct-public"]
 d28977 1
-a30154 1
+d29196 4
+a30154 2
+disk.yandex.*##.public__root:style(padding-right: inherit !important)
 disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !important)
 a30281 5
 ! Independent Media

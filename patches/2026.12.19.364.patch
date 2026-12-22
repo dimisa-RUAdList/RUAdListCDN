@@ -1,8 +1,8 @@
-diff name:ruadlist lines:48 checksum:27ee1b5dd4
+diff name:ruadlist lines:68 checksum:f0d354849e
 d4 2
 a5 2
-! Last modified: Tue, 22 Dec 2026 03:50:20 +0000
-! Diff-Path: ../patches/2026.12.22.230.patch#ruadlist
+! Last modified: Tue, 22 Dec 2026 11:22:50 +0000
+! Diff-Path: ../patches/2026.12.22.682.patch#ruadlist
 a4199 1
 ||net-teaser.com^$third-party
 a9568 1
@@ -22,12 +22,18 @@ d18451 1
 a19112 1
 appstorrent.ru##.view-strip
 d19928 1
+d21256 1
+a21256 1
+meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(em > a[href][target="_blank"])
 a22015 1
 yakutia-daily.ru##div[style="min-height: 320px"]
 d22786 2
 d22798 1
 a22798 1
 ||pikabu.ru/ajax/*?voH6h=$xmlhttprequest
+d22896 1
+a22896 1
+pikabu.ru#?#article:-abp-has(> .story__main template)
 a22930 1
 /ad-rotator/pause-roll.json
 a23014 1
@@ -37,13 +43,27 @@ a23282 1
 ~e.mail.ru,~kino.mail.ru,mail.ru,sportmail.ru#?#[data-qa="WrapperContent"] div:-abp-has(> [data-rb-slot]:not([class]))
 a24310 1
 sports.ru##div[class^="navigation"][class*="banner"]
+a24410 1
+ya.ru##.masonry-feed
+d24414 1
+a24414 1
+ya.ru##html[class*="secllten_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24416 1
+a24416 1
+ya.ru##section[style*="secllten-items-count:"]
 a24434 4
 yandex.*###content-feed
 yandex.*##.content-feed-ssr
 yandex.*##.promo-fab
 yandex.*##div[class^="main-home-"][class$="__wrapper"]
+a24500 1
+disk.yandex.ru,disk.yandex.*##[target][class*="fullscreen-banner"]
 a24501 1
 disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
+a24502 1
+disk.yandex.ru,disk.yandex.*##div[class^="direct-public"]
 d28985 1
-a30162 1
+d29204 4
+a30162 2
+disk.yandex.*##.public__root:style(padding-right: inherit !important)
 disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !important)
