@@ -1,12 +1,14 @@
-diff name:ruadlist lines:136 checksum:8ca5962584
+diff name:ruadlist lines:148 checksum:7f721d0e54
 d4 2
 a5 2
-! Last modified: Thu, 24 Dec 2026 08:42:25 +0000
-! Diff-Path: ../patches/2026.12.24.522.patch#ruadlist
+! Last modified: Thu, 24 Dec 2026 16:22:23 +0000
+! Diff-Path: ../patches/2026.12.24.982.patch#ruadlist
 a9271 1
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 a9569 1
 ||net-teaser.com^$popup
+a10467 1
+||freeradio.com.ua/wp-content/*.cta-popup.min.
 d10802 1
 d12306 4
 d13394 1
@@ -17,6 +19,9 @@ d13738 1
 d15001 1
 a15001 1
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+d15299 1
+a15299 1
+agravery.com,babla.ru,clickthis.blog,cont.ws,dp.ua,dumskaya.net,filehippo.com,ifun.ru,inform-ua.info,kinda.media,klops.ru,liga.net,lookmeet.tv,mmovote.ru,myshared.ru,news.pn,obsuzhday.com,pik.net.ua,primpogoda.ru,prostopleer.com,regmarkets.ru,riavrn.ru,tempmailg.com,tut.by,vgolos.ua,vogue.ru,vz.ru,zaks.ru##.ad
 a15303 1
 edersaas.ru,sakha-sire.ru##.ad-block-post
 d15813 1
@@ -25,6 +30,8 @@ a15813 1
 d15890 1
 a15890 1
 novyny.pro##.banner_container
+a16171 1
+kinoafisha.info##.bottomVideoSlot
 d16198 1
 a16198 1
 agroinfo.kz##.brand
@@ -37,16 +44,19 @@ sakha-sire.ru##.dmi-ads-header
 d16659 1
 d16684 1
 d16686 1
-a17175 1
-appstorrent.ru##.item-pane
+a17117 1
+appstorrent.ru##.info-slot
 d17190 4
 d17203 1
 d17342 1
+a17721 1
+appstorrent.ru##.note-shell-row
 d17821 1
-a17843 1
-appstorrent.ru##.part-inner-row
 d17896 1
 d17918 1
+d18161 1
+a18161 1
+fonzo.ru,hemingway-lib.ru,kinogo.biz,kosht.media,oka.fm,sms24.info,sms24.me,ternopoliany.te.ua##.rek
 d18330 1
 d18452 1
 d18520 3
@@ -81,8 +91,10 @@ d22797 1
 a22797 1
 ||pikabu.ru/ajax/*?voH5h=$xmlhttprequest
 d22876 2
+d22882 1
 d22895 1
-a22895 1
+a22895 2
+pikabu.ru#?#article:-abp-has(> .story__main aside)
 pikabu.ru#?#article:-abp-has(> .story__main template)
 d23258 6
 a23263 3

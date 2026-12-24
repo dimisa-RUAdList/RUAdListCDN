@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Thu, 24 Dec 2026 08:42:25 +0000
-! Diff-Path: ../patches/2026.12.24.522.patch#ruadlist
+! Last modified: Thu, 24 Dec 2026 16:22:23 +0000
+! Diff-Path: ../patches/2026.12.24.982.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -10467,6 +10467,7 @@ surl.*#?#.text-center:-abp-has(> form > .disabled) > p ~ *
 ||fishing-mr.ru/modal/
 ||form-assets.mailchimp.com/snippet/$domain=kyivpost.com
 ||free-software.com.ua/wp-content/plugins/fancybox-for-wordpress/
+||freeradio.com.ua/wp-content/*.cta-popup.min.
 ||gdz-free.ru/files/stuHover$script
 ||gidmed.com/wp-content/plugins/social-community-popup/
 ||glazey.info/template/js/popup-mail.js$script
@@ -15291,7 +15292,7 @@ dtf.ru,vc.ru##.account-menu a[href^="/store"]
 dtf.ru##.account-menu a[href^="https://edu.vc.ru"]
 digger.ru##.acid
 alvin-almazov.ru##.active_bet
-agravery.com,babla.ru,clickthis.blog,cont.ws,dp.ua,dumskaya.net,filehippo.com,ifun.ru,inform-ua.info,kinda.media,klops.ru,kosht.media,liga.net,lookmeet.tv,mmovote.ru,myshared.ru,news.pn,obsuzhday.com,pik.net.ua,primpogoda.ru,prostopleer.com,regmarkets.ru,riavrn.ru,tempmailg.com,tut.by,vgolos.ua,vogue.ru,vz.ru,zaks.ru##.ad
+agravery.com,babla.ru,clickthis.blog,cont.ws,dp.ua,dumskaya.net,filehippo.com,ifun.ru,inform-ua.info,kinda.media,klops.ru,liga.net,lookmeet.tv,mmovote.ru,myshared.ru,news.pn,obsuzhday.com,pik.net.ua,primpogoda.ru,prostopleer.com,regmarkets.ru,riavrn.ru,tempmailg.com,tut.by,vgolos.ua,vogue.ru,vz.ru,zaks.ru##.ad
 versii.com##.ad ~ noindex
 gta5-mods.com##.ad-above-mod-dl-btn
 online.zakon.kz,pravda-nn.ru,zaycev.fm##.ad-banner
@@ -16165,6 +16166,7 @@ kingisepp-today.ru,xn----etbbecbrbp5ahkja1ae7v.xn--p1ai##.bottom-banner-ks
 osocionike.ru##.bottom-money
 whl.khl.ru##.bottom-partners
 android-club.ws,noddb.ru##.bottom-rkl
+kinoafisha.info##.bottomVideoSlot
 obrkarta.ru##.bottom_abs_info
 forum.finance.ua,moscow-post.com,oc.kg##.bottom_banner
 delovoigorod.ru##.bottom_bun
@@ -17106,6 +17108,7 @@ egida.by##.infTable.goods-list
 itvmg.com,rivne1.tv##.info
 image2you.ru##.info > .t_tips2
 interfax.ru##.info-landing-wrap
+appstorrent.ru##.info-slot
 babla.ru##.info-wrapper
 cyberleninka.ru#?#.infoblock > .full:-abp-has(> div[style*="height:"] > div > div[id^="adfox_"])
 galka.if.ua#?#.infoblock:-abp-has(> a.infoblock-count[target="_blank"])
@@ -17164,7 +17167,6 @@ business.ua##.islands--recommended
 carambatv.ru##.item-adv
 vsezdorovo.com#?#.item-content:-abp-has(> .title > a[href*="//zen.yandex.ru/"])
 russkoekino.net##.item-full > .list-items ~ .subcol
-appstorrent.ru##.item-pane
 topgearrussia.ru##.item.promo
 frankmedia.ru#?#.item:-abp-has(> .news-preview .partners)
 obmenvsem.org#?#.item:-abp-has(> div > [src*="pek.png"])
@@ -17705,6 +17707,7 @@ c-s.net.ua##.nopad > center > a[href][target="_blank"]
 footballhd.ru##.nopromo_view
 kerch.fm##.norkos
 habr.com##.nornickel-special
+appstorrent.ru##.note-shell-row
 cossa.ru##.noteFrame
 esp8266.ru##.notice[data-notice-id="1"]
 sandero.ru##.notices_img_ad
@@ -17826,7 +17829,6 @@ sportnet.live##.parent
 business.ua##.parner--news
 business.ua##.parner--side-news
 fc-zenit.ru##.parnters-foot
-appstorrent.ru##.part-inner-row
 tulapressa.ru##.part_block
 detector.media##.parthners
 chehov-vid.ru,fbr.info##.partner
@@ -18142,7 +18144,7 @@ bdg.by##.region-sidebar-second-inner > .block ~ .block .rtecenter
 kv.by##.region-top-banner
 calorizator.ru#?#.region[id^="content-"] > .block:-abp-has(script:-abp-contains(/adsbygoogle|advmanager|yadblock/i))
 kinogo.my,kinogohd.im,kinogomy.net,kinogoua.net##.regpro
-fonzo.ru,hemingway-lib.ru,kinogo.biz,oka.fm,sms24.info,sms24.me,ternopoliany.te.ua##.rek
+fonzo.ru,hemingway-lib.ru,kinogo.biz,kosht.media,oka.fm,sms24.info,sms24.me,ternopoliany.te.ua##.rek
 buzulukday.ru,nsday.ru,orenday.ru,perevolockday.ru,saltday.ru,sorochinskday.ru##.rek,.rek ~ .ramka
 med-heal.ru##.rek-bar
 yapolitic.ru##.rek-bot
@@ -22842,7 +22844,6 @@ pikabu.ru#?#article:-abp-has(> .story__left .story__pin)
 pikabu.ru#?#article:-abp-has(> .story__left > div:not([class]))
 pikabu.ru#?#article:-abp-has(> .story__left > span:first-child)
 pikabu.ru#?#article:-abp-has(> .story__left > span:only-child)
-pikabu.ru#?#article:-abp-has(> .story__main > aside)
 pikabu.ru#?#article:-abp-has(> .story__main > div:not(:-abp-has(*)))
 pikabu.ru#?#article:-abp-has(> .story__main > div:not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div:only-child)
@@ -22855,6 +22856,7 @@ pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :empty ~ div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ span)
 pikabu.ru#?#article:-abp-has(> .story__main > span:empty)
+pikabu.ru#?#article:-abp-has(> .story__main aside)
 pikabu.ru#?#article:-abp-has(> .story__main template)
 pikabu.ru#?#article:-abp-has(> .story__main:not(:-abp-has(*)))
 kp.kg,kp.kz,kp.ru,md.kp.media#?#body > #app div:-abp-properties(background-color: rgb(225, 231, 235))
