@@ -1,8 +1,8 @@
-diff name:ruadlist lines:44 checksum:c5c6a88101
+diff name:ruadlist lines:54 checksum:91f5d09380
 d4 2
 a5 2
-! Last modified: Fri, 25 Dec 2026 10:16:15 +0000
-! Diff-Path: ../patches/2026.12.25.616.patch#ruadlist
+! Last modified: Fri, 25 Dec 2026 17:38:48 +0000
+! Diff-Path: ../patches/2026.12.25.1058.patch#ruadlist
 a10469 1
 ||freeradio.com.ua/wp-content/*.cta-popup.min.
 d10807 1
@@ -22,6 +22,8 @@ a18145 1
 fonzo.ru,hemingway-lib.ru,kinogo.biz,kosht.media,oka.fm,sms24.info,sms24.me,ternopoliany.te.ua##.rek
 a20710 1
 appstorrent.ru##article > .right > div > a[target="_blank"]
+a21175 1
+rutube.ru##div[class*="home-promo-animation-module_"]
 d22698 1
 a22698 1
 wildberries.ru,wildberries.*##div[class*="-bnr"]
@@ -35,11 +37,19 @@ a23783 1
 lenta.news,lenta.ru##._branded
 a23893 1
 lenta.news,lenta.ru##div[class*="magnit-widget"]
+a24157 1
+sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 a27462 1
 tvzavr.ru##.ablock-container
+a28606 2
+mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
+! ---
 d29232 1
 a29232 1
 dzen.ru,sportsdzen.ru##[aria-label] > div[class*="_content"] > div > div > div[style*="height:"] > div div[id]
 d30405 1
 a30405 1
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,rbc.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
+a30467 2
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))

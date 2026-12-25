@@ -1,8 +1,8 @@
-diff name:ruadlist lines:174 checksum:c5c6a88101
+diff name:ruadlist lines:184 checksum:91f5d09380
 d4 2
 a5 2
-! Last modified: Fri, 25 Dec 2026 10:16:15 +0000
-! Diff-Path: ../patches/2026.12.25.616.patch#ruadlist
+! Last modified: Fri, 25 Dec 2026 17:38:48 +0000
+! Diff-Path: ../patches/2026.12.25.1058.patch#ruadlist
 a4199 1
 ||net-teaser.com^$third-party
 a9270 1
@@ -84,6 +84,8 @@ d20517 1
 a20739 1
 appstorrent.ru##article > .right > div > a[target="_blank"]
 d21187 3
+a21207 1
+rutube.ru##div[class*="home-promo-animation-module_"]
 d21256 1
 a21256 1
 meduza.io#?#div[class="GeneralMaterial-module-article"] > p[class^="SimpleBlock-module_p_"]:first-child:-abp-has(em > a[href][target="_blank"])
@@ -132,6 +134,8 @@ a23813 1
 lenta.news,lenta.ru##._branded
 a23923 1
 lenta.news,lenta.ru##div[class*="magnit-widget"]
+a24187 1
+sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 a24310 1
 sports.ru##div[class^="navigation"][class*="banner"]
 a24410 1
@@ -160,6 +164,9 @@ a27651 2
 aif.ru,ain.ua,bit.ua,budport.com.ua,ixbt.com,ko.com.ua,kv.by,mc.today,newstudio.tv,oper.ru,pay-day.ru,sc2tv.ru,stopgame.ru,userstyles.org,zakarpatpost.net##body:not(#id):style(background-image: none !important)
 2pay-day.ru,4video.adult,aif.ru,ain.ua,bit.ua,budport.com.ua,ixbt.com,ko.com.ua,kv.by,mc.today,newstudio.tv,oper.ru,sc2tv.ru,stopgame.ru,userstyles.org,zakarpatpost.net##html:not(#id):style(background-image: none !important)
 d28546 6
+a28634 2
+mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
+! ---
 d28986 1
 d29205 4
 d29265 1
@@ -173,3 +180,6 @@ disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !impo
 d30438 1
 a30438 1
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,rbc.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
+a30500 2
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))

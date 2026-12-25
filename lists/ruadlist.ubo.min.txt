@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Fri, 25 Dec 2026 10:16:15 +0000
-! Diff-Path: ../patches/2026.12.25.616.patch#ruadlist
+! Last modified: Fri, 25 Dec 2026 17:38:48 +0000
+! Diff-Path: ../patches/2026.12.25.1058.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -21175,6 +21175,7 @@ sportsdaily.ru##div[class*="giftButton"]
 tm.ati.su,trucks.ati.su#?#div[class*="grid-user-data"]:-abp-has(> [class*="user-data-grid"] > :empty)
 prnt.sc##div[class*="grundik"]
 sravni.ru##div[class*="hero-section_branding_"]
+rutube.ru##div[class*="home-promo-animation-module_"]
 stratege.ru##div[class*="info"] > div[class$="_title"]
 stratege.ru##div[class*="info"] > div[class$="_title"] ~ div[class$="_outer"]
 fishki.net##div[class*="is_adv_post"]
@@ -24159,6 +24160,7 @@ sports.ru##.in-read-yadv
 sports.ru##.js-ad-label
 sports.ru##.layout-branding
 sports.ru##.layout__branding
+sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 sports.ru##.match-card-cta-button
 sports.ru##.match-factoid-item__betting
 sports.ru##.match-factoid-item__bookmaker-button
@@ -28609,6 +28611,8 @@ motorpage.ru##body.noscroll:style(overflow: auto !important)
 ! ---
 movieshok.ru##.wrapp_content:style(margin-top: 0 !important)
 ! ---
+mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
+! ---
 my-hit.org##.navbar-default:style(margin-bottom: 0 !important)
 ! ---
 myseason.club##.wrapper main:style(margin-top: 0 !important)
@@ -30470,6 +30474,8 @@ gazeta.press,gazeta.ru,lenta.news,lenta.ru,secretmag.ru,wmj.ru##iframe[src^="htt
 !#endif
 !#if env_mv3
 payment.mts.ru###__next > div[id^="adfox_"]:not(:empty):style(display: block !important)
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
 $script,responseheader=x-yandex-req-id,domain=dzen.ru|sportsdzen.ru
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(abort-current-script, document.createElement, blockPage)
 dtf.ru##+js(addEventListener-defuser, click, '', elements, a[href^="/"][data-router-link])
