@@ -1,8 +1,8 @@
-diff name:ruadlist lines:60 checksum:0cf0cf4abf
+diff name:ruadlist lines:68 checksum:fea26f5a60
 d4 2
 a5 2
-! Last modified: Sat, 26 Dec 2026 16:15:23 +0000
-! Diff-Path: ../patches/2026.12.26.975.patch#ruadlist
+! Last modified: Sat, 26 Dec 2026 20:46:49 +0000
+! Diff-Path: ../patches/2026.12.26.1246.patch#ruadlist
 a13951 1
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 a13953 1
@@ -49,6 +49,11 @@ pornolab.net,pornolab.*##iframe[src*="banner"]
 pornolab.net,pornolab.*#?#.forums > tbody > tr[id]:-abp-has(> td script)
 a24161 1
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
+a26290 1
+||ya.*/adfox/$third-party
+d26293 2
+a26294 1
+||yandex.*/adfox/$third-party
 a27658 3
 24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
 24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
@@ -59,3 +64,6 @@ mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text
 a30472 2
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
+d30480 1
+a30480 1
+/adfox/*/getCode$third-party,xmlhttprequest

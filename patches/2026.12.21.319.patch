@@ -1,8 +1,8 @@
-diff name:ruadlist lines:213 checksum:0cf0cf4abf
+diff name:ruadlist lines:221 checksum:fea26f5a60
 d4 2
 a5 2
-! Last modified: Sat, 26 Dec 2026 16:15:23 +0000
-! Diff-Path: ../patches/2026.12.26.975.patch#ruadlist
+! Last modified: Sat, 26 Dec 2026 20:46:49 +0000
+! Diff-Path: ../patches/2026.12.26.1246.patch#ruadlist
 a9271 1
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 a9569 1
@@ -183,6 +183,11 @@ a24504 1
 disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
 a24505 1
 disk.yandex.ru,disk.yandex.*##div[class^="direct-public"]
+a26310 1
+||ya.*/adfox/$third-party
+d26313 2
+a26314 1
+||yandex.*/adfox/$third-party
 a27486 1
 tvzavr.ru##.ablock-container
 d27652 2
@@ -212,3 +217,6 @@ a30439 1
 a30501 2
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
+d30509 1
+a30509 1
+/adfox/*/getCode$third-party,xmlhttprequest

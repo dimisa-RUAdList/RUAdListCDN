@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Sat, 26 Dec 2026 16:15:23 +0000
-! Diff-Path: ../patches/2026.12.26.975.patch#ruadlist
+! Last modified: Sat, 26 Dec 2026 20:46:49 +0000
+! Diff-Path: ../patches/2026.12.26.1246.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -26293,10 +26293,10 @@ zarulem.ws##td[style^="text-align:center;width:50%"]
 ||xn--b1aygfn8d.xn--p1ai/informer/$third-party
 ||xstats.in^
 ||xxx-news.$third-party
+||ya.*/adfox/$third-party
 ||ya.ru/adfox/
 ||yandex-games.ru/ok/banners/
-||yandex.*/adfox/
-||yandex.*/ads/adfox/$third-party
+||yandex.*/adfox/$third-party
 ||yandex.net/banner/
 ||yandex.ru./$third-party
 ||yandexo.ru/rek/
@@ -30489,7 +30489,7 @@ e.mail.ru##+js(no-setTimeout-if, '()=>n()', 50)
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(prevent-setTimeout, _0x)
 e.mail.ru##+js(set-constant, Object.prototype.hasAdBlock, false)
 e.mail.ru#@#+js(set-constant, Object.prototype.hasAdBlock, null)
-/adfox/*/getCode?$third-party,xmlhttprequest
+/adfox/*/getCode$third-party,xmlhttprequest
 @@||dzen.ru^$generichide
 @@||sportsdzen.ru^$generichide
 com,~hoster.ru,me,net,org,ru##a[href*="://hoster.ru"][target="_blank"]:not(thanks-opennet.ru)
