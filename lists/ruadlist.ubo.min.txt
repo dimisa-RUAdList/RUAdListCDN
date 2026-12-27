@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Sun, 27 Dec 2026 14:26:08 +0000
-! Diff-Path: ../patches/2026.12.27.866.patch#ruadlist
+! Last modified: Sun, 27 Dec 2026 19:37:47 +0000
+! Diff-Path: ../patches/2026.12.27.1177.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -21492,7 +21492,7 @@ samaragovorit.ru##div[class^="rec"]
 newsler.ru,xittv.net##div[class^="rec-"]
 up.mk.ua##div[class^="reclam_"]
 radioprofusion.com##div[class^="reclama_"]
-brovary.net.ua,neboleem.net,zhenskij-sajt-katerina.ru##div[class^="rek"]
+brovary.net.ua,neboleem.net,uaserials.my,zhenskij-sajt-katerina.ru##div[class^="rek"]
 vesti.az##div[class^="rek_"]
 noteru.com,uzl71.ru##div[class^="reklama"]
 cyberleninka.ru##div[class^="relap-"]
@@ -24227,6 +24227,7 @@ sports.ru##.widget-odds
 sports.ru##.write-post__placeholder:empty
 @@||r.sprts.ru/recommender/|$xmlhttprequest,domain=www.sports.ru
 sports.ru#?#[analytic-id="facts"]:not(:-abp-has(*))
+sports.ru##[app-props-facade]
 sports.ru##[bonus-sum]
 sports.ru##[class*="bookmaker-ratings"]
 cyber.sports.ru##[class*="okko"]
@@ -24933,6 +24934,7 @@ zarulem.ws##td[style^="text-align:center;width:50%"]
 ||akabo.ru^
 ||alawar.ru/onlinegames/*&link=
 ||alfabank.ru/api/banners/$third-party
+||alfapartners.tech^$third-party
 ||aliprofi.ru^$third-party
 ||allnews24.me^$third-party
 ||allnewspoint.com^$third-party
