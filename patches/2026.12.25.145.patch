@@ -1,10 +1,11 @@
-diff name:ruadlist lines:108 checksum:5c865fc4f8
+diff name:ruadlist lines:123 checksum:71f1fdd0cc
 d4 2
 a5 2
-! Last modified: Mon, 28 Dec 2026 06:02:02 +0000
-! Diff-Path: ../patches/2026.12.28.362.patch#ruadlist
+! Last modified: Mon, 28 Dec 2026 16:20:35 +0000
+! Diff-Path: ../patches/2026.12.28.980.patch#ruadlist
 a10295 1
 finposter.com.ua##.hero-deco
+d10978 1
 a13951 1
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 a13953 1
@@ -33,6 +34,9 @@ a19654 1
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
 a19950 1
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
+d20127 1
+a20127 1
+cloudnetworks.ru,flapler.com,korsars.pro,mods-game.net,mt.today,mywebpc.ru,rufonts.ru,sportcast.online,uchi.ru,vc.ru##a[href*="clck.ru"]
 a20712 1
 appstorrent.ru##article > .right > div > a[target="_blank"]
 a21177 1
@@ -48,6 +52,9 @@ a21830 1
 itnet.com.ua##div[id^="phoenix"]
 a22033 1
 www.kinopoisk.ru##div[style^="--integration-brand-color:"]
+d22764 1
+a22764 1
+||pikabu.ru/ajax/*?voH4h=$xmlhttprequest
 d23732 26
 a23757 27
 pornolab.net,pornolab.*###banner-stub
@@ -81,8 +88,14 @@ a24144 1
 tribuna.com##.card__bookie-widget
 a24161 1
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
-a24219 1
-sports.ru##[app-props-facade]
+a24245 1
+sports.ru##[match-id][app-props-facade]
+d24390 1
+a24390 1
+ya.ru##html[class*="seclltes_top "] main > div[class*="__"] ~ div[class*="__"] ~ div[class*="__"] > div
+d24392 1
+a24392 1
+ya.ru##section[style*="seclltes-items-count:"]
 a24536 1
 yandex.ru,yandex.*##.sidebar-view__panel .card-placeholder-view
 a24924 1
@@ -101,6 +114,8 @@ mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text
 ! ---
 a28659 1
 obozrevatel.com##body:style(overflow: auto !important)
+a29789 1
+uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
 a30472 2
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
 vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
