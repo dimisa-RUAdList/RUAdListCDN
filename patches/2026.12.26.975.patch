@@ -1,14 +1,18 @@
-diff name:ruadlist lines:80 checksum:ed6e67f95b
+diff name:ruadlist lines:100 checksum:610619bdf0
 d4 2
 a5 2
-! Last modified: Tue, 29 Dec 2026 08:09:25 +0000
-! Diff-Path: ../patches/2026.12.29.489.patch#ruadlist
+! Last modified: Tue, 29 Dec 2026 16:28:53 +0000
+! Diff-Path: ../patches/2026.12.29.988.patch#ruadlist
 a10295 1
 finposter.com.ua##.hero-deco
 d10978 1
+d11641 1
 a12248 2
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
+d14996 4
+a14999 1
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 d15459 1
 a15459 1
 fireman.club,pershij.com.ua,prostoprosport.ru,qrz.ru,track24.ru,ufanet.ru,xsport.ua##.advertising
@@ -22,6 +26,8 @@ a17941 1
 prostomob.com##.post-after-content-ads
 a18105 1
 prostomob.com##.rcv-ad-wrapper
+a18189 1
+radikal.host##.rh-iv-banner
 a19541 1
 ku66.ru##[data-ad-load-state]
 a19563 2
@@ -29,6 +35,8 @@ finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
 a19655 1
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
+a19666 1
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 a19951 1
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
 d20128 1
@@ -43,6 +51,8 @@ itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
 d21491 1
 a21491 1
 brovary.net.ua,neboleem.net,uaserials.my,zhenskij-sajt-katerina.ru##div[class^="rek"]
+a21571 1
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 d21772 1
 a21833 1
 itnet.com.ua##div[id^="phoenix"]
@@ -51,6 +61,8 @@ www.kinopoisk.ru##div[style^="--integration-brand-color:"]
 d22767 1
 a22767 1
 ||pikabu.ru/ajax/*?voH4h=$xmlhttprequest
+a23825 1
+championat.com,championat.ru##.mc-banner
 a24148 1
 tribuna.com##.card__bookie-widget
 a24250 1
@@ -63,6 +75,9 @@ a24397 1
 ya.ru##section[style*="seclltes-items-count:"]
 a24541 1
 yandex.ru,yandex.*##.sidebar-view__panel .card-placeholder-view
+d24584 1
+a24584 1
+dzen.ru,sportsdzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 a24929 1
 ||alfapartners.tech^$third-party
 a26295 1
@@ -76,6 +91,11 @@ a29703 1
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 a29799 1
 uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
+d30416 3
+d30483 2
+a30484 2
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-before(content: /^\"В/))
 d30492 1
 a30492 1
 /adfox/*/getCode$third-party,xmlhttprequest

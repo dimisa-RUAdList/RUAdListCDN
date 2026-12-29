@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Tue, 29 Dec 2026 08:09:25 +0000
-! Diff-Path: ../patches/2026.12.29.489.patch#ruadlist
+! Last modified: Tue, 29 Dec 2026 16:28:53 +0000
+! Diff-Path: ../patches/2026.12.29.988.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -11638,7 +11638,6 @@ igdz1.ru^$script,domain=igdz.ru
 ||e-flash.com.ua/templates/historylost/images/demo/
 ||e-ink-reader.ru/adb/
 ||e-libra.ru/modules/*offers/
-||e.radikal.host/*.$document
 ||eadaily.com/i/ad/$image
 ||easytrack.pro/
 ||echomsk.static-storage.net/**&block=$script
@@ -14995,10 +14994,7 @@ trend-city.ru###sp-left
 igra-prestoloff.cx#?##sp-right > .sp-inner > .module:-abp-has([id*="ScriptRoot"])
 igra-prestoloff.cx#?##sp-right > .sp-inner > .module:-abp-has([onerror])
 gamegpu.com,hi.dn.ua,slavinfo.dn.ua###sp-top-banners
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([aria-label^="Вам видны"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has([data-testid="feed_replaced_item_notify_modal"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 rebill.me###space
 rebill.me###space + a[target="_blank"]
 31tv.ru###special-link
@@ -18194,6 +18190,7 @@ tmbw.ru#?#.reviewwidget:-abp-has(.adwidget)
 medvesti.com##.rew-block
 matchtv.ru##.rexona_player_play
 tass.ru##.rfm-marquee-container
+radikal.host##.rh-iv-banner
 62info.ru##.rhead
 check-host.net##.ri-btive
 meta.ua##.riaBanner
@@ -19675,6 +19672,7 @@ radiosputnik.ru##[data-type="banner"]
 dotabuff.com##[data-type="elo-placement"]
 historyrusedu.ru##[data-uk-grid-match*="target"]
 libertycity.net,libertycity.ru##[data-umami-event*="Brand"]
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 nv.ua##[data-unit_type="bnr"]
 conversion.im##[data-url*="/banners/"]
 shuba.life##[data-v-app] button[tabindex]
@@ -21584,6 +21582,7 @@ news.pn##div[class^="za-columns-"]
 vk.com,vk.ru##div[data-ad-view]
 vk.com,vk.ru##div[data-ad]
 ~m.vk.com,vk.com##div[data-ads]
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 tonkosti.ru##div[data-antares="true"]
 hellomagazine.com##div[data-api="/API/banners"]
 tut.by##div[data-atom-marker="kupi_block"]
@@ -23839,6 +23838,7 @@ ferra.ru,letidor.ru,moslenta.ru,motor.ru,passion.ru,quto.ru,secretmag.ru,wmj.ru#
 moslenta.ru##.lb-ad-visible + div:not([data-qa="partner-wrapper"])
 news.rambler.ru##.linkitbe-content-container script + div:empty
 gazeta.press,gazeta.ru##.m_zen
+championat.com,championat.ru##.mc-banner
 lenta.news,lenta.ru##.olympiad
 lenta.news,lenta.ru##.promo-block
 championat.com,championat.ru##.recommender-block ~ .banner + div:not([class*="comments"])
@@ -24600,7 +24600,7 @@ tv.yandex.ru,tv.yandex.*##script[nonce] + script[nonce] + div[class]
 dzen.ru###branded-banner
 dzen.ru##.adv-skeleton___main
 dzen.ru##.climate-calendar-container > .climate-calendar-container__content ~ div
-dzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
+dzen.ru,sportsdzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 dzen.ru##.mini-suggest__popup-extra .slices
 dzen.ru##[aria-label^="Peкл"]
 dzen.ru##[aria-label^="Карточк"][aria-label*=" p"][aria-label*="кл"]
@@ -30436,9 +30436,6 @@ vkvideo.ru/video_ext.php##+js(set-constant, Object.prototype.autoplay, undefined
 ||vk.ru/video_ext.php?$third-party,subdocument,removeparam=autoplay
 ||vk.ru/video_ext.php?*partner_name=viqeo$third-party,subdocument,removeparam=js_api
 ||vkvideo.ru/video_ext.php?$third-party,subdocument,removeparam=autoplay
-! ---
-tsargrad.tv##.video-aside
-tsargrad.tv##.video-aside:remove()
 ! Zmctrack
 24boxing.com.ua,avtovod.com.ua,bigmir.net,bilshe.com,buhgalter.com.ua,buhgalter911.com,businessua.com,censor.net,defence-ua.com,dengi.ua,ditey.com,epravda.com.ua,f1analytic.com,facenews.ua,factor.ua,football-ukraine.com,football24.ua,footballgazeta.com,footballtransfer.com.ua,gazeta.ua,glianec.com,gorod.dp.ua,hvylya.net,i.ua,inforesist.org,isport.ua,ivona.ua,knigavuhe.org,kolobok.ua,kriminal.tv,liga.net,meteo.ua,meteofor.com.ua,nnovosti.info,nv.ua,panno4ka.net,pogodaua.com,pravda.com.ua,rbc.ua,real-vin.com,sportanalytic.com,stravy.net,tochka.net,tv.ua,viva.ua,vsetv.com,www.ukr.net,zdorovia.com.ua##+js(remove-node-text, script, "Shadow)
 bigmir.net,buhgalter.com.ua,buhgalter911.com,dengi.ua,ditey.com,facenews.ua,factor.ua,gorod.dp.ua,pogodaua.com,vsetv.com##body > div:not([id]):not([class]):not([style]):empty:remove()
@@ -30503,8 +30500,8 @@ gazeta.press,gazeta.ru,lenta.news,lenta.ru,secretmag.ru,wmj.ru##iframe[src^="htt
 !#endif
 !#if env_mv3
 payment.mts.ru###__next > div[id^="adfox_"]:not(:empty):style(display: block !important)
-vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
-vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-before(content: /^\"В/))
 $script,responseheader=x-yandex-req-id,domain=dzen.ru|sportsdzen.ru
 game4you.top,innal.top,naylo.top,rustorka.com,rustorka.net,rustorka.top,rustorkacom.lib##+js(abort-current-script, document.createElement, blockPage)
 dtf.ru##+js(addEventListener-defuser, click, '', elements, a[href^="/"][data-router-link])

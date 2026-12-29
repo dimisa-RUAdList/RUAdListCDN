@@ -1,14 +1,18 @@
-diff name:ruadlist lines:60 checksum:ed6e67f95b
+diff name:ruadlist lines:80 checksum:610619bdf0
 d4 2
 a5 2
-! Last modified: Tue, 29 Dec 2026 08:09:25 +0000
-! Diff-Path: ../patches/2026.12.29.489.patch#ruadlist
+! Last modified: Tue, 29 Dec 2026 16:28:53 +0000
+! Diff-Path: ../patches/2026.12.29.988.patch#ruadlist
 a10295 1
 finposter.com.ua##.hero-deco
 d10978 1
+d11641 1
 a12248 2
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
+d14996 4
+a14999 1
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 d15459 1
 a15459 1
 fireman.club,pershij.com.ua,prostoprosport.ru,qrz.ru,track24.ru,ufanet.ru,xsport.ua##.advertising
@@ -20,11 +24,15 @@ a17942 1
 prostomob.com##.post-after-content-ads
 a18106 1
 prostomob.com##.rcv-ad-wrapper
+a18190 1
+radikal.host##.rh-iv-banner
 a19542 1
 ku66.ru##[data-ad-load-state]
 a19564 2
 finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
+a19668 1
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 d20131 1
 a20131 1
 cloudnetworks.ru,flapler.com,korsars.pro,mods-game.net,mt.today,mywebpc.ru,rufonts.ru,sportcast.online,uchi.ru,vc.ru##a[href*="clck.ru"]
@@ -35,12 +43,16 @@ itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
 d21495 1
 a21495 1
 brovary.net.ua,neboleem.net,uaserials.my,zhenskij-sajt-katerina.ru##div[class^="rek"]
+a21575 1
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 d21776 1
 a21837 1
 itnet.com.ua##div[id^="phoenix"]
 d22772 1
 a22772 1
 ||pikabu.ru/ajax/*?voH4h=$xmlhttprequest
+a23830 1
+championat.com,championat.ru##.mc-banner
 a24153 1
 tribuna.com##.card__bookie-widget
 a24255 1
@@ -51,6 +63,9 @@ ya.ru##html[class*="seclltes_top "] main > div[class*="__"] ~ div[class*="__"] ~
 d24402 1
 a24402 1
 ya.ru##section[style*="seclltes-items-count:"]
+d24590 1
+a24590 1
+dzen.ru,sportsdzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 a24935 1
 ||alfapartners.tech^$third-party
 a28675 1
@@ -59,3 +74,8 @@ a29709 1
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 a29805 1
 uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
+d30422 3
+d30489 2
+a30490 2
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-before(content: /^\"В/))

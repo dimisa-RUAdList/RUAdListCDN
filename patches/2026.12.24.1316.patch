@@ -1,11 +1,12 @@
-diff name:ruadlist lines:137 checksum:ed6e67f95b
+diff name:ruadlist lines:153 checksum:610619bdf0
 d4 2
 a5 2
-! Last modified: Tue, 29 Dec 2026 08:09:25 +0000
-! Diff-Path: ../patches/2026.12.29.489.patch#ruadlist
+! Last modified: Tue, 29 Dec 2026 16:28:53 +0000
+! Diff-Path: ../patches/2026.12.29.988.patch#ruadlist
 a10295 1
 finposter.com.ua##.hero-deco
 d10978 1
+d11641 1
 a12248 2
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
@@ -13,6 +14,9 @@ a13951 1
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 a13953 1
 appstorrent.ru###OlderVersions > div > a[target="_blank"]
+d14994 4
+a14997 1
+vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 d15457 1
 a15457 1
 fireman.club,pershij.com.ua,prostoprosport.ru,qrz.ru,track24.ru,ufanet.ru,xsport.ua##.advertising
@@ -30,6 +34,8 @@ a17940 1
 prostomob.com##.post-after-content-ads
 a18104 1
 prostomob.com##.rcv-ad-wrapper
+a18188 1
+radikal.host##.rh-iv-banner
 d19387 1
 a19387 1
 profinance.ru,segodnya.co.il##[aria-label^="Реклама"]
@@ -40,6 +46,8 @@ finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
 a19654 1
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
+a19665 1
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 a19950 1
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
 d20127 1
@@ -57,6 +65,8 @@ itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
 d21488 1
 a21488 1
 brovary.net.ua,neboleem.net,uaserials.my,zhenskij-sajt-katerina.ru##div[class^="rek"]
+a21568 1
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 d21769 1
 a21830 1
 itnet.com.ua##div[id^="phoenix"]
@@ -94,6 +104,8 @@ pornolab.net,pornolab.*##a[href*="vsexshop.ru"]
 pornolab.net,pornolab.*##div[id^="bn-"]
 pornolab.net,pornolab.*##iframe[src*="banner"]
 pornolab.net,pornolab.*#?#.forums > tbody > tr[id]:-abp-has(> td script)
+a23821 1
+championat.com,championat.ru##.mc-banner
 a23896 1
 lenta.news,lenta.ru##div[class*="magnit-widget"]
 a24143 1
@@ -110,6 +122,9 @@ a24391 1
 ya.ru##section[style*="seclltes-items-count:"]
 a24535 1
 yandex.ru,yandex.*##.sidebar-view__panel .card-placeholder-view
+d24578 1
+a24578 1
+dzen.ru,sportsdzen.ru##.dzen-layout--navigation-tab__isAdventTab-ln
 a24923 1
 ||alfapartners.tech^$third-party
 a26289 1
@@ -130,9 +145,10 @@ a29692 1
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 a29788 1
 uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
+d30405 3
 a30471 2
-vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-after(content: /^\"В/))
-vk.ru###spa_layout_content > div[style*="--vkui--z_index_popout"]:has(h2 > span:matches-css-before(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-after(content: /^\"В/))
+vk.ru###spa_layout_content > div[style]:has(h2 > span:matches-css-before(content: /^\"В/))
 d30479 1
 a30479 1
 /adfox/*/getCode$third-party,xmlhttprequest
