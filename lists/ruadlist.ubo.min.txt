@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Wed, 30 Dec 2026 11:45:29 +0000
-! Diff-Path: ../patches/2026.12.30.705.patch#ruadlist
+! Last modified: Wed, 30 Dec 2026 23:35:11 +0000
+! Diff-Path: ../patches/2026.12.30.1415.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -23351,6 +23351,7 @@ dzen.ru,sportsdzen.ru##div[class^="news-mt-advert"]
 dzen.ru##div[class^="news-site--news-"]::after
 dzen.ru##div[class^="news-site--news-"][class*="__container-"]
 dzen.ru,sportsdzen.ru##div[data-ad-index]
+dzen.ru,sportsdzen.ru##div[data-testid="story-prediction-banner"]
 dzen.ru##div[id*="discrete-feed-banner"]
 dzen.ru,sportsdzen.ru##div[id*="floor_ad"]
 dzen.ru##div[id*="story-skeleton"]
@@ -23969,6 +23970,7 @@ nova.rambler.ru##section > article[class*=" Serp__item"]:not([class^=" Serp__ite
 ||static.rambler.ru/browser/check-support.js
 ||trafffgen.rambler.ru^
 ||winline.rambler.ru^
+||www.rambler.ru/creative/*.webp|$xmlhttprequest
 !#if ext_abp
 www.rambler.ru#?##app > div:-abp-properties(min-height: 250px)
 rambler.ru#?#.commercial-branding div:-abp-properties(min-height: 125px)
