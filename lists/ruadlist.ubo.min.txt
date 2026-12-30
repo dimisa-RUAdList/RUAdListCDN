@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Wed, 30 Dec 2026 03:26:57 +0000
-! Diff-Path: ../patches/2026.12.30.206.patch#ruadlist
+! Last modified: Wed, 30 Dec 2026 11:45:29 +0000
+! Diff-Path: ../patches/2026.12.30.705.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -11266,7 +11266,7 @@ igdz1.ru^$script,domain=igdz.ru
 ||av.by/imag*/branding/
 ||avata.ru/images/240x400.png
 ||avata.ru/windows.gif
-||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by
+||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by|ixbt.com|ixbt.games|ixbt.pro
 ||avensis-club.ru/images/R/
 ||aviafly.ru/js|
 ||avianews.ru/c/?
@@ -12094,10 +12094,12 @@ igdz1.ru^$script,domain=igdz.ru
 ||ivi.ru/branding/
 ||ivi.ru/player/*autostart$subdocument,domain=moevideo.net|playreplay.net|playvideolink.com|videochart.net
 ||iviche.com/images/commertials/
+||ixbt.*/build/earlyhb/early-ads-adfox-
 ||ixbt.*/cgi-bin/banqs.cgi
 ||ixbt.com/branding/
 ||ixbt.online/banners/
 ||ixbt.online^*/brandings/
+||ixbt.su/ixbt-images/
 ||iz.ru^*/banners/
 ||izgr.ru/files/*.gif|$image
 ||izvestia.kiev.ua/assets/img/*banner
@@ -16224,6 +16226,7 @@ info.sibnet.ru##.branding-wrapper > a
 prophotos.ru##.branding:not(body)
 citydog.by##.brandingBottom
 citydog.by##.brandingTop
+ixbt.com##.branding__disclosure
 prophotos.ru##.branding__footer
 china-review.com.ua,meat-expert.ru##.branding_adv
 tut.by##.branding_bottom_links
@@ -22744,7 +22747,7 @@ ictv.ua,vikna.tv##div[id^="div-gpt-ad-"]
 ! запросы
 ! ловушка для обфускации дзена: главная, статьи, новости, погода
 /^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/(?:[^/?0-9]*[0-9]){5}[^/?]*(?:\?.*)?$/$script
-/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|main|mob|mobe|mod|mode)\.bundle\..*$/$script
+/^https:\/\/static\.dzeninfra\.ru\/s3\/zen-apps\/[^?]*\/[^/?]*\.(?:d|core|main|mob|mod|mode)\.bundle\..*$/$script
 ://dzen.ru/pogoda/$script,xmlhttprequest
 ||dzen.ru/a/$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
 ||dzen.ru/articles$csp=script-src 'unsafe-inline' 'unsafe-eval' data: static.dzeninfra.ru/react/ static.dzeninfra.ru/s3/zen-apps/ static.dzeninfra.ru/s3/zen-lib/ yandex.ru/ads/ vk.com/dist/ vk.com/js/api/videoplayer.js vk.com/dist/public/api/
@@ -23322,6 +23325,7 @@ dzen.ru,sportsdzen.ru##[id*="_R-F-"]
 dzen.ru,sportsdzen.ru##[id*="_R-G-"]
 dzen.ru,sportsdzen.ru##[id*="_R-H-"]
 dzen.ru,sportsdzen.ru##[id*="_R-I-"]
+dzen.ru,sportsdzen.ru##[id*="_R-K-"]
 dzen.ru,sportsdzen.ru##[id*="_R-N-"]
 dzen.ru,sportsdzen.ru##[id*="_R-Q-"]
 dzen.ru,sportsdzen.ru##[id*="_R-T-"]
@@ -28387,7 +28391,8 @@ ixbt.market,www.ixbt.com###page-wrapper > #wrapper:style(padding-top: 0 !importa
 www.ixbt.com###page-wrapper > .tm-wrapper > .tm:style(margin-bottom: auto !important)
 www.ixbt.com###page-wrapper:style(background-color: white !important)
 www.ixbt.com##.branding .main__container:style(margin-top: unset !important)
-www.ixbt.com##html:not(.dark) > body:style(background-color: inherit !important)
+www.ixbt.com##html:not([data-design="classic"]) > body:style(background-color: inherit !important)
+www.ixbt.com##html[data-design="classic"] > body:style(background-color: #ffffff !important)
 ! исправление ошибок и косяков оригинальной вёрстки
 ixbt.market,www.ixbt.com###page-wrapper .container:style(max-width: 100% !important)
 ixbt.com##.b-content__pagecontent > .b-content--wrapper > .g-grid:style(margin-top: unset !important)
