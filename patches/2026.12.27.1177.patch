@@ -1,8 +1,8 @@
-diff name:ruadlist lines:103 checksum:1b87cd408c
+diff name:ruadlist lines:119 checksum:bf66e2fbd3
 d4 2
 a5 2
-! Last modified: Fri, 01 Jan 2027 12:37:41 +0000
-! Diff-Path: ../patches/2027.1.1.757.patch#ruadlist
+! Last modified: Fri, 01 Jan 2027 20:48:02 +0000
+! Diff-Path: ../patches/2027.1.1.1248.patch#ruadlist
 a10295 1
 finposter.com.ua##.hero-deco
 d10978 1
@@ -25,6 +25,8 @@ a15459 1
 fireman.club,pershij.com.ua,prostoprosport.ru,qrz.ru,track24.ru,ufanet.ru,xsport.ua##.advertising
 a16228 1
 ixbt.com##.branding__disclosure
+a16583 1
+rtvi.com##.default-layout__billboard
 a17067 1
 finposter.com.ua##.hv-offers
 a17510 1
@@ -35,6 +37,8 @@ a18106 1
 prostomob.com##.rcv-ad-wrapper
 a18190 1
 radikal.host##.rh-iv-banner
+a18325 1
+mt.today##.sales-menu-link
 a19472 1
 id.vk.com,id.vk.ru##[class^="AdvertisingBanner"]
 a19542 1
@@ -44,6 +48,8 @@ finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
 a19668 1
 ixbt.com,ixbt.games,ixbt.pro##[data-unit]
+a20025 1
+mt.today##a[href*="/skidki_i_akcii_"]
 d20131 1
 a20131 1
 cloudnetworks.ru,flapler.com,korsars.pro,mods-game.net,mt.today,mywebpc.ru,rufonts.ru,sportcast.online,uchi.ru,vc.ru##a[href*="clck.ru"]
@@ -73,6 +79,10 @@ a23956 1
 ||www.rambler.ru/creative/*.webp|$xmlhttprequest
 a24153 1
 tribuna.com##.card__bookie-widget
+a24172 1
+sports.ru##.match-card__odds
+a24223 1
+sports.ru##.teaser-advertiser
 d24230 1
 a24256 1
 sports.ru##[match-id][app-props-facade]
@@ -97,6 +107,12 @@ a29711 1
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 a29807 1
 uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
+a30385 5
+! RTVI
+rtvi.com##.cookie-banner
+rtvi.com##.default-layout__navigation:style(top: 0 !important)
+rtvi.com##[inert]:remove-attr(inert)
+rtvi.com##body:style(position: static !important)
 d30424 3
 d30491 2
 a30492 2

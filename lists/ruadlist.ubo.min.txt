@@ -1,8 +1,8 @@
 [uBlock Origin 1.0]
 ! Title: RU AdList for uBO only
 ! Expires: 4 days
-! Last modified: Fri, 01 Jan 2027 12:37:41 +0000
-! Diff-Path: ../patches/2027.1.1.757.patch#ruadlist
+! Last modified: Fri, 01 Jan 2027 20:48:02 +0000
+! Diff-Path: ../patches/2027.1.1.1248.patch#ruadlist
 ! Diff-Expires: 5 hours
 ! License: https://github.com/dimisa-RUAdList/RUAdListCDN/blob/main/LICENSE
 ! *** ruadlist:RuAdList-uBO.txt ***
@@ -16582,6 +16582,7 @@ optimistt.ru##.dcont .b_center
 fc-zenit.ru##.ddb-adv
 dermatitanet.ru##.ddd
 pcprogs.net##.dds
+rtvi.com##.default-layout__billboard
 qwe.ru##.default_menu > div:first-child
 botanam.net,gdzputina.me##.desctop
 ixbt.com,ixbt.market##.deskadv
@@ -18329,6 +18330,7 @@ ukrfootball.ua##.saduf
 nastroyvse.ru#?#.saitbar_bock:-abp-has(.mpwidget)
 autosakhcom.ru,sakh.com,sakh.name##.sakhui-b
 fitomarket.com.ua##.sales-box
+mt.today##.sales-menu-link
 rk.karelia.ru##.sam-container a[href]:not([href*="rk.karelia.ru"])
 hi-tech.ua##.sam-pro-container
 forum.antichat.club##.sam3Bannner2Uni
@@ -20034,6 +20036,7 @@ flatfy.lun.ua##a[href*="/redirect-andromeda/"]
 soccer.ru##a[href*="/redirect.php?destination"]
 rubryka.com##a[href*="/reklama/"]
 docfilms.info##a[href*="/search?"][href*="pid="]
+mt.today##a[href*="/skidki_i_akcii_"]
 vedomosti.ru##a[href*="/sport/rb"]
 scores24.live##a[href*="/sportbooks"]
 chezasite.com##a[href*="/stat/click-"][target="_blank"]
@@ -24188,6 +24191,7 @@ sports.ru##.layout-branding
 sports.ru##.layout__branding
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 sports.ru##.match-card-cta-button
+sports.ru##.match-card__odds
 sports.ru##.match-factoid-item__betting
 sports.ru##.match-factoid-item__bookmaker-button
 sports.ru##.match-factoids
@@ -24239,6 +24243,7 @@ sports.ru##.short-news > [data-content-name]
 sports.ru##.short-news > br
 sports.ru#?#.short-news > p:-abp-has(> .advert_material)
 sports.ru##.social-links__zn
+sports.ru##.teaser-advertiser
 sports.ru##.teaser-before-links__adv-label
 cyber.sports.ru##.teaser-bookmaker
 sports.ru##.widget-odds
@@ -30406,6 +30411,11 @@ patephone.com##+js(no-setTimeout-if, lastTick)
 patephone.com##+js(set-local-storage-item, rwDemo, $remove$)
 patephone.com##+js(set-local-storage-item, rws, $remove$)
 patephone.com##.reward-info
+! RTVI
+rtvi.com##.cookie-banner
+rtvi.com##.default-layout__navigation:style(top: 0 !important)
+rtvi.com##[inert]:remove-attr(inert)
+rtvi.com##body:style(position: static !important)
 ! Hsmedia автоплей на Shkulev Media
 116.ru,14.ru,161.ru,164.ru,173.ru,178.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru,www.fontanka.ru,ya62.ru##+js(set-attr, [class^="articleBlockVideo_"] video[src*="hsmedia.ru/"], controls, true)
 116.ru,14.ru,161.ru,164.ru,173.ru,178.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru,www.fontanka.ru,ya62.ru##[class^="articleBlockVideo_"] video[src*="hsmedia.ru/"] ~ button

@@ -1,8 +1,8 @@
-diff name:ruadlist lines:51 checksum:1b87cd408c
+diff name:ruadlist lines:67 checksum:bf66e2fbd3
 d4 2
 a5 2
-! Last modified: Fri, 01 Jan 2027 12:37:41 +0000
-! Diff-Path: ../patches/2027.1.1.757.patch#ruadlist
+! Last modified: Fri, 01 Jan 2027 20:48:02 +0000
+! Diff-Path: ../patches/2027.1.1.1248.patch#ruadlist
 d11269 1
 a11269 1
 ||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by|ixbt.com|ixbt.games|ixbt.pro
@@ -16,12 +16,18 @@ a15001 1
 vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 a16230 1
 ixbt.com##.branding__disclosure
+a16585 1
+rtvi.com##.default-layout__billboard
 a18196 1
 radikal.host##.rh-iv-banner
+a18331 1
+mt.today##.sales-menu-link
 a19478 1
 id.vk.com,id.vk.ru##[class^="AdvertisingBanner"]
 a19677 1
 ixbt.com,ixbt.games,ixbt.pro##[data-unit]
+a20034 1
+mt.today##a[href*="/skidki_i_akcii_"]
 d21286 1
 a21586 1
 ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
@@ -36,6 +42,10 @@ a23841 1
 championat.com,championat.ru##.mc-banner
 a23967 1
 ||www.rambler.ru/creative/*.webp|$xmlhttprequest
+a24184 1
+sports.ru##.match-card__odds
+a24235 1
+sports.ru##.teaser-advertiser
 a24559 1
 yandex.ru,yandex.*##.map-widget-app ._skeleton
 d24603 1
@@ -45,6 +55,12 @@ d28390 1
 a28390 2
 www.ixbt.com##html:not([data-design="classic"]) > body:style(background-color: inherit !important)
 www.ixbt.com##html[data-design="classic"] > body:style(background-color: #ffffff !important)
+a30400 5
+! RTVI
+rtvi.com##.cookie-banner
+rtvi.com##.default-layout__navigation:style(top: 0 !important)
+rtvi.com##[inert]:remove-attr(inert)
+rtvi.com##body:style(position: static !important)
 d30439 3
 d30506 2
 a30507 2
